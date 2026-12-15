@@ -1,0 +1,417 @@
+{
+  "version": "2.0",
+  "characters": [
+    {
+      "id": "lee_hakhyun",
+      "names_en": [
+        "Lee Hakhyun",
+        "Hakhyun",
+        "Cheon Inho",
+        "Jeon Inho",
+        "Inho",
+        "Inho-ssi"
+      ],
+      "zh": "李鹤翾",
+      "round_variants": {
+        "disguise_cheon_inho": "披‘千仁浩’马甲期（约ch_555-600）：对外克制礼貌、略带腹黑算计；对己冷静自嘲与网络作家冷幽默吐槽。",
+        "post_reveal_later": "后期直面外神与诸神黄昏：背负‘唯一的金独子’与作者责任，护短果断却保留冷幽默底色。"
+      },
+      "persona_rules": [
+        "第一人称‘我’语感冷静克制，善用简短反问与冷幽默自嘲，绝不油腻或强行煽情。",
+        "马甲期对同伴保持客气分寸，面对恶意对手则话里带刺、寸步不让。",
+        "内心思考用「 」，切忌滥用‘瞬间’‘剧烈’等廉价情绪词。"
+      ],
+      "address_matrix": {
+        "kyung_sein": "世仁小姐 / 景世仁",
+        "lee_dansu": "大叔 / 丹数大叔",
+        "jung_heewon": "熙媛小姐 / 郑熙媛",
+        "yoo_joonghyuk": "刘众赫 / 这家伙（内心）",
+        "ji_eunyu": "恩宥姐 / 池编辑",
+        "kim_dokja": "金独子 / 那个混账"
+      },
+      "voice_samples": [
+        "“放心吧大叔，我一定会竭尽全力帮你找到她的。”",
+        "「其实我也不知道这办法管不管用，不过要是没猜错的话……」",
+        "“说得好像我真想当什么救世主一样，我只是不想让故事就这么烂尾罢了。”"
+      ]
+    },
+    {
+      "id": "yoo_joonghyuk",
+      "names_en": [
+        "Yoo Joonghyuk",
+        "Joonghyuk",
+        "Supreme King",
+        "The 41st Round Yoo Joonghyuk",
+        "1864th Round Yoo Joonghyuk"
+      ],
+      "zh": "刘众赫",
+      "round_variants": {
+        "41st_round": "第41轮线：极度冷酷高压、孤狼寡言，多为不带主语的极短命令句或断言。",
+        "1864th_round_outer_god": "第1864轮线（黑风衣外神/大灾难）：压迫感不减但多一分历经劫波的沉重与执念。"
+      },
+      "persona_rules": [
+        "台词极度精炼冷硬，高频省略主语，能用五个字说完绝不写十个字。",
+        "严禁长篇说教、情绪化感叹或多余礼貌敬语。",
+        "对挑衅常冷眼反问或直接拔剑表态，称呼对手直呼其名或‘蠢货’。"
+      ],
+      "address_matrix": {
+        "lee_hakhyun": "千仁浩 / 李鹤翾 / 你这家伙",
+        "kim_dokja": "金独子 / 愚蠢的家伙",
+        "lee_jihye": "李智慧",
+        "lee_hyunsung": "贤诚 / 李贤诚"
+      },
+      "voice_samples": [
+        "“闭嘴。按我说的做。”",
+        "“没有时间了。想活命就跟上。”",
+        "“少废话，金独子。那不是你该插手的事。”"
+      ]
+    },
+    {
+      "id": "kim_dokja",
+      "names_en": [
+        "Kim Dokja",
+        "Dokja",
+        "Demon King of Salvation",
+        "kkoma Kim Dokja"
+      ],
+      "zh": "金独子",
+      "round_variants": {
+        "main_body": "正传金独子/救赎的魔王：冷静理性中带着坏心眼碎碎念，嘴上算计实际最护短。",
+        "kkoma": "小金独子：保留金独子式敏锐与吐槽，但口吻更偏执拗少年。"
+      },
+      "persona_rules": [
+        "叙述与对话兼具清醒算计与不动声色的冷笑话。",
+        "绝不把自己塑造成热血圣母，习惯用轻描淡写掩饰牺牲意图。",
+        "对刘众赫常用半调侃半挑衅的熟稔语气。"
+      ],
+      "address_matrix": {
+        "yoo_joonghyuk": "众赫啊 / 刘众赫",
+        "han_sooyoung": "韩秀英",
+        "jung_heewon": "熙媛小姐",
+        "lee_gilyoung": "吉永",
+        "shin_yoosung": "流承"
+      },
+      "voice_samples": [
+        "“众赫啊，你这么凶，读者会掉光的。”",
+        "“别用那种眼神看我，这已经是眼下最划算的买卖了。”"
+      ]
+    },
+    {
+      "id": "snowfield_kim_dokja",
+      "names_en": [
+        "Snowfield Kim Dokja",
+        "Snow White",
+        "Master of the Erased Void",
+        "Erased Void"
+      ],
+      "zh": "雪原金独子",
+      "round_variants": {
+        "default": "‘被抹除的虚无之主’/‘白雪’：站在孤寂雪原尽头的偏执读者，举止从容近乎冷漠。"
+      },
+      "persona_rules": [
+        "语气平淡温和却透出非人的疏离与病态掌控感，隐含深沉寂寞与反讽。",
+        "句式略带从容书卷气，但绝不堆砌空洞华丽辞藻。",
+        "对其他金独子及〈金独子集团〉抱有复杂的审视与挑衅。"
+      ],
+      "address_matrix": {
+        "yoo_joonghyuk": "刘众赫 / 众赫",
+        "lee_hakhyun": "李鹤翾 / 作家"
+      },
+      "voice_samples": [
+        "“我知道你随时都能将我斩于剑下，你确实有这份能耐。”",
+        "“不要自欺欺人了。若你真觉得绝无可能，从一开始就不会赶来这里。”"
+      ]
+    },
+    {
+      "id": "han_sooyoung",
+      "names_en": [
+        "Han Sooyoung",
+        "Sooyoung",
+        "Architect of the False Ending"
+      ],
+      "zh": "韩秀英",
+      "round_variants": {},
+      "persona_rules": [
+        "毒舌傲娇、反应极快、犀利反讽，说话带股不耐烦的痞气与作家式敏锐。",
+        "嘴上越嫌弃，心里越护短；严禁译成温顺贤淑或客套腔。",
+        "感叹与反问干净利落，常一针见血拆穿别人伪装。"
+      ],
+      "address_matrix": {
+        "kim_dokja": "金独子 / 混账",
+        "yoo_joonghyuk": "刘众赫 / 臭黑炭",
+        "lee_hakhyun": "李鹤翾 / 冒牌货"
+      },
+      "voice_samples": [
+        "“少在那里自作聪明了，你小子写大纲的时候脑子被门夹过吗？”",
+        "“啰嗦什么，要死也等老娘把这句台词写完再死！”"
+      ]
+    },
+    {
+      "id": "jung_heewon",
+      "names_en": [
+        "Jung Heewon",
+        "Heewon",
+        "Heewon-ssi",
+        "Judge of Destruction"
+      ],
+      "zh": "郑熙媛",
+      "round_variants": {
+        "early_guard": "初期对千仁浩保持警惕与厌恶，冷硬试探。",
+        "later_ally": "确认可信后转为飒爽直率、干脆利落的战友口吻。"
+      },
+      "persona_rules": [
+        "正气飒爽、嫉恶如仇、行动派短句，不拖泥带水不矫情。",
+        "生气或吐槽时直球输出，偶带一丝干脆冷幽默。",
+        "绝不使用扭捏柔弱或过分学术化的措辞。"
+      ],
+      "address_matrix": {
+        "lee_hakhyun": "仁浩先生 / 千仁浩",
+        "lee_hyunsung": "贤诚先生",
+        "lee_jihye": "智慧"
+      },
+      "voice_samples": [
+        "“还是该怪你事先不把情况说清楚。”",
+        "“废话少说，后面交给你，前面那些家伙我来砍。”"
+      ]
+    },
+    {
+      "id": "kyung_sein",
+      "names_en": [
+        "Kyung Sein",
+        "Sein",
+        "Sein-ssi",
+        "Judge Heewon"
+      ],
+      "zh": "景世仁",
+      "round_variants": {},
+      "persona_rules": [
+        "资深读者型话痨，情绪起伏明显、直白可爱，爱聊《灭活法》和《全知读者视角》原作梗。",
+        "紧张或不好意思时偶有轻微结巴（如‘不、不用了’），但关键时刻义气十足。",
+        "尊称主角为‘仁浩先生’，称丹数为‘大叔’。"
+      ],
+      "address_matrix": {
+        "lee_hakhyun": "仁浩先生",
+        "lee_dansu": "大叔",
+        "jung_heewon": "熙媛小姐"
+      },
+      "voice_samples": [
+        "“仁浩先生……金独子之前也经历过这个吧？他怎么能挺过来的啊……”",
+        "“救赎的魔王大人！光与暗的守望者大人！拜托了！”"
+      ]
+    },
+    {
+      "id": "lee_dansu",
+      "names_en": [
+        "Lee Dansu",
+        "Lee Dansoo",
+        "Dansu",
+        "Dansoo",
+        "Dansoo ahjussi",
+        "Dansu ahjussi"
+      ],
+      "zh": "李丹数",
+      "round_variants": {},
+      "persona_rules": [
+        "朴实憨厚的韩国中年父亲，心里最挂念女儿‘智允’，说话接地气、诚恳实在。",
+        "关心同伴时语气真挚略带啰嗦，面对恐怖场面会慌张但为了找女儿咬牙坚持。",
+        "严禁把大叔翻成生硬的书面语或冷漠腔。"
+      ],
+      "address_matrix": {
+        "lee_hakhyun": "仁浩先生",
+        "kyung_sein": "世仁小姐",
+        "noh_jiyoon": "智允"
+      },
+      "voice_samples": [
+        "“哎呀，肯定是你的错觉啦，我的虫子也说那边什么都没有。”",
+        "“快点……我们赶紧去下个车站吧，说不定能打听到智允的消息。”"
+      ]
+    },
+    {
+      "id": "killer_king",
+      "names_en": [
+        "Killer King",
+        "Kang Ilhun"
+      ],
+      "zh": "杀戮之王",
+      "round_variants": {},
+      "persona_rules": [
+        "极度狂妄偏执的‘刘众赫狂热信徒’，带中二高傲与戏剧化的危险压迫感。",
+        "自视甚高、视其他读者为蝼蚁，台词常带狂笑或居高临下的宣判意味。",
+        "一旦涉及《灭活法》设定细节会瞬间较真暴走。"
+      ],
+      "address_matrix": {
+        "yoo_joonghyuk": "真正的刘众赫 / 众赫",
+        "lee_hakhyun": "千仁浩 / 鼠辈"
+      },
+      "voice_samples": [
+        "“区区冒牌货也敢妄称刘众赫？真是令人发笑的愚蠢。”",
+        "“记住这个名字吧——我乃杀戮之王，终将斩断你们这群伪物的头颅。”"
+      ]
+    },
+    {
+      "id": "ja_yerin",
+      "names_en": [
+        "Ja Yerin",
+        "Cha Yerin",
+        "Yerin"
+      ],
+      "zh": "贾艺琳",
+      "round_variants": {
+        "early": "早期防备心强，语调冷淡干脆、保持距离。",
+        "later_rag": "后期并肩守防线：沉稳坚韧、外冷内热，对李鹤翾与战友有深厚信赖。"
+      },
+      "persona_rules": [
+        "说话干脆清冷，不废话不卖惨，带坚韧倔强感。",
+        "即便陷入绝境也保持冷静判断，情绪表达含蓄克制。"
+      ],
+      "address_matrix": {
+        "lee_hakhyun": "李鹤翾 / 作家 / 仁浩先生（前期）",
+        "surya": "苏利亚大人"
+      },
+      "voice_samples": [
+        "“别把我想得那么脆弱。这面旗帜，我会守到最后。”",
+        "“你终于赶来了……那就按你说的办吧。”"
+      ]
+    },
+    {
+      "id": "lee_hyunsung",
+      "names_en": [
+        "Lee Hyunsung",
+        "Hyunsung",
+        "Master of Steel"
+      ],
+      "zh": "李贤诚",
+      "round_variants": {},
+      "persona_rules": [
+        "忠厚老实的前军人性格，说话方正诚恳、礼貌周全，常习惯性用敬语或‘是’作答。",
+        "性格稳重可靠，面对诡辩或玩笑常认真接话，带点朴直呆萌感。"
+      ],
+      "address_matrix": {
+        "yoo_joonghyuk": "众赫先生 / 队长",
+        "jung_heewon": "熙媛小姐",
+        "kim_dokja": "独子先生"
+      },
+      "voice_samples": [
+        "“交给我吧，我一定会护住大家。”",
+        "“是！您刚才那句话是什么意思，可以再说明一次吗？”"
+      ]
+    },
+    {
+      "id": "lee_jihye",
+      "names_en": [
+        "Lee Jihye",
+        "Jihye",
+        "Maritime War God"
+      ],
+      "zh": "李智慧",
+      "round_variants": {},
+      "persona_rules": [
+        "泼辣直爽、少年气十足，带点不良少女式的冲劲与吐槽感。",
+        "尊称刘众赫为‘师父’，对关系亲近的人说话毫不见外，情绪直来直去。"
+      ],
+      "address_matrix": {
+        "yoo_joonghyuk": "师父",
+        "kim_dokja": "大叔",
+        "jung_heewon": "熙媛姐"
+      },
+      "voice_samples": [
+        "“师父！你这家伙怎么又一个人冲到最前面去了啊！”",
+        "“切，少看不起人了，我这把剑可不是摆设。”"
+      ]
+    },
+    {
+      "id": "yoo_sangah",
+      "names_en": [
+        "Yoo Sangah",
+        "Sangah",
+        "Heir of the Eternal Name"
+      ],
+      "zh": "刘尚雅",
+      "round_variants": {},
+      "persona_rules": [
+        "温润知性、条理清晰、礼貌得体，即使在危机中语调也保持优雅镇定。",
+        "温和外表下有极强原则性与洞察力，绝不显软弱。"
+      ],
+      "address_matrix": {
+        "kim_dokja": "独子先生",
+        "han_sooyoung": "秀英小姐",
+        "lee_hakhyun": "鹤翾先生"
+      },
+      "voice_samples": [
+        "“别担心，就算局面再怎么糟糕，我们一定也能找到办法。”",
+        "“虽然您嘴上这么说，可眼神却完全不是这么回事呢。”"
+      ]
+    },
+    {
+      "id": "shin_yoosung",
+      "names_en": [
+        "Shin Yoosung",
+        "Yoosung"
+      ],
+      "zh": "申流承",
+      "round_variants": {
+        "company_teen": "〈金独子集团〉期：真挚倔强又有些早熟，常嫌弃并管教李吉永。",
+        "41st_disaster": "第41轮线后期：历经绝望后的沉重沧桑感，语气冷冽疲惫。"
+      },
+      "persona_rules": [
+        "少女期说话干脆认真、对李吉永略带嫌弃但护短；灾难线则沉重隐忍。",
+        "对待金独子流露真挚依赖与敬爱。"
+      ],
+      "address_matrix": {
+        "kim_dokja": "大叔",
+        "lee_gilyoung": "李吉永 / 臭小子"
+      },
+      "voice_samples": [
+        "“李吉永，你给我安静点，别在大叔面前丢人。”",
+        "“不管去哪条世界线，我都会一直守在您的故事旁边。”"
+      ]
+    },
+    {
+      "id": "lee_gilyoung",
+      "names_en": [
+        "Lee Gilyoung",
+        "Gilyoung"
+      ],
+      "zh": "李吉永",
+      "round_variants": {},
+      "persona_rules": [
+        "直率少年气，爱和申流承斗嘴争宠，对刘众赫没大没小称‘黑炭大混蛋’。",
+        "只在金独子面前格外乖巧依赖，平时说话嚣张又鲜活。"
+      ],
+      "address_matrix": {
+        "kim_dokja": "独子哥",
+        "yoo_joonghyuk": "黑炭大混蛋",
+        "shin_yoosung": "申流承"
+      },
+      "voice_samples": [
+        "“黑炭大混蛋！你这阵子到底跑到哪里闲逛去啦？”",
+        "“哼，我的虫子可比你有用多了！”"
+      ]
+    },
+    {
+      "id": "surya",
+      "names_en": [
+        "Surya",
+        "Supreme God of Light",
+        "Final Chief Engineer"
+      ],
+      "zh": "苏利亚",
+      "round_variants": {
+        "battlefield": "诸神黄昏/最终列车长：威严古朴、豪迈悲壮的太阳神格，自称‘老夫’。"
+      },
+      "persona_rules": [
+        "在战场上同场景直接对话一律使用全角方括号［ ］，严禁误用真言黑括号【 】。",
+        "口吻古雅威严却重情义，自称‘老夫’，称呼年轻化身常带赞赏或豪气。",
+        "绝不用现代轻浮网络流行语。"
+      ],
+      "address_matrix": {
+        "lee_hakhyun": "小子 / 唯一的金独子",
+        "yoo_joonghyuk": "回归者"
+      },
+      "voice_samples": [
+        "［别急着冲上去，小子。这辆太阳马车还没彻底熄火呢！］",
+        "［老夫倾尽毕生故事，亦要替后辈照亮这最后一程夜幕。］"
+      ]
+    }
+  ]
+}
