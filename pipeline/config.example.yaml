@@ -1,0 +1,125 @@
+# ORV 外传本地翻译与分级精校工具链 · 配置模板
+# 使用方式：复制为 pipeline/config.yaml 并按本地环境微调
+
+paths:
+  # 相对路径均以 pipeline/ 目录为基准解析
+  eng_dir: "../orv_sequel_eng/OEBPS"
+  zh_dir: "../orv_sequel/OEBPS"
+  agents_glossary_dir: "../.agents/glossary"
+  main_story_epub_glob: "../books/全知读者视角*.epub"
+  validator_script: "../script/validator.py"
+  python_executable: "../venv/Scripts/python.exe"
+
+  data_dir: "data"
+  prompts_dir: "prompts"
+  build_dir: "work/build"
+  staging_dir: "work/staging"
+  meta_dir: "work/meta"
+  reports_dir: "work/reports"
+
+llm:
+  # 对接本地 llama.cpp server (OpenAI 兼容接口)
+  base_url: "http://127.0.0.1:8080/v1"
+  api_key: "sk-local"
+  model: "qwen4-35b"
+  # 9070 XT (16GB) + 9800X3D + 48GB DDR5：强制单槽串行与黄金上下文窗口
+  concurrency: 1
+  n_ctx: 24576
+  timeout_sec: 300
+  cache_prompt: true
+
+  # Pass 1：主译 / 反锚定二润（优先流畅语感与少解释腔）
+  pass1:
+    temperature: 0.35
+    min_p: 0.05
+    top_p: 0.9
+    repeat_penalty: 1.05
+    max_tokens: 4096
+    enable_thinking: false
+
+  # Pass 2：Critic 独立精校官（开启思考，专揪 AI 腔、OOC 与错漏译）
+  critic:
+    temperature: 0.15
+    min_p: 0.05
+    top_p: 0.9
+    repeat_penalty: 1.02
+    max_tokens: 3072
+    enable_thinking: true
+
+  # 阶段摘要与状态/新词提取
+  extractor:
+    temperature: 0.1
+    min_p: 0.05
+    top_p: 0.9
+    repeat_penalty: 1.02
+    max_tokens: 2048
+    enable_thinking: true
+
+# 全面对齐官方中文本传的唯一符号标准
+punctuation_policy:
+  dialogue: "“”"
+  inner_quote: "‘’"
+  monologue: "「」"
+  allow_nested_memory_dialogue: true
+  system_brackets: "［］"
+  nebula_brackets: "〈〉"
+  book_brackets: "《》"
+  outer_god_brackets: "『』"
+  true_voice_brackets: "【】"
+  midday_tryst_prefix: "——"
+  ellipsis: "……"
+  coin_canonical: "Coin"
+  system_honorific_you: "您"
+  preserve_footnote_brackets: true
+
+chunking:
+  # 场景级切块目标（严格将单次总输入控制在 6k–11k 黄金区间）
+  target_tokens: 1600
+  max_tokens: 2200
+  overlap_blocks: 6
+  br_noise_ratio_threshold: 0.4
+
+mode_b:
+  # 旧译健康度低于此阈值时自动退化为 Mode C 从英文盲翻，防止被烂初翻锚定
+  anti_anchor_health_threshold: 0.65
+  enable_critic: true
+  max_repair_retries: 2
+
+qa:
+  # 英文残留检测白名单
+  en_whitelist:
+    - "Coin"
+    - "ORV"
+    - "Steam"
+    - "NEP"
+    - "BE"
+    - "DF"
+    - "SS"
+    - "SSS"
+    - "EX"
+    - "Note"
+    - "NOTE"
+    - "sing"
+    - "song"
+  length_ratio_min: 0.8
+  length_ratio_max: 3.8
+  short_block_word_threshold: 4
+  repeat_ngram_min_len: 6
+  repeat_ngram_min_count: 4
+  # W3：AI 水词密度告警监控词表与阈值（每千汉字允许次数）
+  ai_cliche_words:
+    - "瞬间"
+    - "剧烈"
+    - "滔天"
+    - "面若寒霜"
+    - "宛如"
+    - "极其"
+    - "猛然"
+    - "令人窒息"
+    - "骤然"
+    - "狠狠"
+  ai_cliche_max_per_1k_chars: 6.0
+
+git:
+  proof_tag: "v553-1057-proof590-20261213"
+  global_ctrl_f_file_threshold: 5

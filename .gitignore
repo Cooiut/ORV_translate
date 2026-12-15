@@ -5,3 +5,14 @@ books/
 jre17/
 script/unique_chars.txt
 orv_sequel/OEBPS/fonts
+
+# Python & test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local translation pipeline runtime & scratch
+pipeline/config.yaml
+pipeline/work/
+pipeline/scratch/
