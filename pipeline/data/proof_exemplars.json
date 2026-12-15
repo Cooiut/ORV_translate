@@ -1,0 +1,2964 @@
+{
+  "version": "2.0",
+  "proof_tag": "v553-1057-proof590-20261213",
+  "chapter_range": [
+    553,
+    590
+  ],
+  "total_chapters_mined": 31,
+  "exemplars": [
+    {
+      "id": "ch587_134",
+      "chapter": 587,
+      "scene_type": "banter_monologue",
+      "en_context": "\"What's wrong with you, Inho-ssi, really?\"",
+      "draft_zh": "“我可没跟你开玩笑，前面这地段马上就要蹦出不干净的东西了。到时候只要瞅见有什么黑影过来，你就拿这竹杖狠狠地往死里敲就行了。”",
+      "proof_zh": "“我可没跟你开玩笑。前面很快就要遇敌了吧，到时候只要瞅见什么黑影靠近，你就拿这竹杖往死里敲。”\n本传里有郑熙媛在‘幻影监狱’的折磨中发狂的剧情。",
+      "relation": "1:2",
+      "similarity": 0.4655,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 9.0
+    },
+    {
+      "id": "ch582_078",
+      "chapter": 582,
+      "scene_type": "banter_monologue",
+      "en_context": "\"Kallitu.\"",
+      "draft_zh": "“卡利图。”\n随着暗黑守护者吐出沉闷的字节，某种诡异的力量瞬间顺着触手灌注进了三名鼠人的体内。",
+      "proof_zh": "黑暗守护者叫喊着无法理解的语言，某种诡异的力量顺着触手灌注进了三名鼠人的体内。",
+      "relation": "2:1",
+      "similarity": 0.5789,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 8.8
+    },
+    {
+      "id": "ch589_091",
+      "chapter": 589,
+      "scene_type": "banter_monologue",
+      "en_context": "",
+      "draft_zh": "他们一直战到了最后，打到了生命的尽头，终于在这场将整个世界拖入深渊的惨烈战争末尾画上了句号。\n也唯独在这个即将彻底尘埃落定的瞬间，千仁浩才能用这般轻松的口吻说出这句玩笑话。",
+      "proof_zh": "他们战斗了如此之久，终于在此刻愿意为这场争端画上平静的句点。也唯独在这个大势已去的时点，千仁浩才能用轻松的口吻说出这句玩笑话。",
+      "relation": "2:1",
+      "similarity": 0.3796,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 8.8
+    },
+    {
+      "id": "ch576_036",
+      "chapter": 576,
+      "scene_type": "memory_playback",
+      "en_context": "「At that moment, she realized what had happened.」",
+      "draft_zh": "「那一刻，她瞬间顿悟了刚才发生的一切。」",
+      "proof_zh": "「那一刻她领悟了之前发生的一切。」",
+      "relation": "1:1",
+      "similarity": 0.5714,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.4
+    },
+    {
+      "id": "ch587_019",
+      "chapter": 587,
+      "scene_type": "banter_monologue",
+      "en_context": "An disturbing spark was fluttering over Jung Heewon's head, so I hastily added.",
+      "draft_zh": "“什么秃头神仙，是脱发义兵长。他的本名叫泗溟大师，是我们韩半岛历史上非常伟大的人物。是一位极其卓越的英雄。”",
+      "proof_zh": "“什么秃头神仙，是秃头义兵长。他的本名叫泗溟大师，是朝鲜半岛历史上非常伟大的的英雄。”",
+      "relation": "1:1",
+      "similarity": 0.7073,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.4
+    },
+    {
+      "id": "ch568_050",
+      "chapter": 568,
+      "scene_type": "banter_monologue",
+      "en_context": "I was about to say that there's no way I'd do such a thing, but then I remembered that I was Cheon Inho.",
+      "draft_zh": "“不好意思。”\n“他要杀了我！就算不杀我，他也肯定没安好心！”",
+      "proof_zh": "“他要杀我！就算不杀我，也是黄鼠狼给鸡拜年呀！”",
+      "relation": "2:1",
+      "similarity": 0.359,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch573_179",
+      "chapter": 573,
+      "scene_type": "banter_monologue",
+      "en_context": "I opened the 'Dokkaebi Bag' again and searched for the items.",
+      "draft_zh": "「你哄我呢吧。」\n「没，我是说真的。我的确打算用类似的办法。」",
+      "proof_zh": "“绝对没有，因为我真的打算用类似的办法来解围。”",
+      "relation": "2:1",
+      "similarity": 0.4,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch574_031",
+      "chapter": 574,
+      "scene_type": "banter_monologue",
+      "en_context": "Kim Dokja nodded.",
+      "draft_zh": "我又问：\n「我可能会像刚才那样踩错的。」",
+      "proof_zh": "“我可能会像刚才那样踩错位置。”",
+      "relation": "2:1",
+      "similarity": 0.7692,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch575_113",
+      "chapter": 575,
+      "scene_type": "memory_playback",
+      "en_context": "In my fading consciousness, the words were slurred.",
+      "draft_zh": "一定可以。\n「‘这家伙，我可以宰了吧？’」",
+      "proof_zh": "「‘至少我可以宰了这家伙吧？’」",
+      "relation": "2:1",
+      "similarity": 0.5455,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch576_093",
+      "chapter": 576,
+      "scene_type": "banter_monologue",
+      "en_context": "Yoo Joonghyuk spoke again.",
+      "draft_zh": "然而，非但没有任何人走上前来，大家反而满脸惊恐地盯着刘众赫，纷纷向后退去。人群中甚至爆发出了因听到我的“死讯”而产生的骚动与震惊。\n刘众赫再次开口，语气已隐隐有些不耐烦。",
+      "proof_zh": "话音落地，非但没有任何人走上前来，大家反而满脸惊恐地盯着刘众赫纷纷向后退去。因为听到我的“死讯”，人群甚至爆发出了一阵骚乱。",
+      "relation": "2:1",
+      "similarity": 0.6406,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch577_128",
+      "chapter": 577,
+      "scene_type": "banter_monologue",
+      "en_context": "I remembered the lines of the Shin Yooseung's who came as a disaster in the third round.",
+      "draft_zh": "「“‘渴望得到你认可的你，最终死在了你最爱的海里。被痛恨你背后星的日本人残酷地屠杀……你知道刘众赫失去你之后，他是怎么说的吗？’」\n「“‘以后进行海战，怕是要有些吃力了。’」",
+      "proof_zh": "“终其一生都想要得到刘众赫认可的你，死在了你最深爱的海上，被憎恨你背后星的日本人残忍杀害……你可知道失去了这样的你之后，刘众赫他说了什么？”",
+      "relation": "2:1",
+      "similarity": 0.3906,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch578_027",
+      "chapter": 578,
+      "scene_type": "banter_monologue",
+      "en_context": "\"He'll become trashier and trashier, but maybe he's not irredeemable yet. Even in Omniscient Reader, Yoo Joonghyuk was a psychopath at first. He changed later on, so maybe there's a chance for him here.\"",
+      "draft_zh": "「“虽然他后面会变得越来越垃圾，但至少在现阶段，他可能还没有彻底沦丧。哪怕是在《全知读者视角》里，刘众赫一上来也是个精神病，既然他后来能被感化，那说明这里说不定也还有一丝转机。”」\n江山易改，本性难移，但人物设定却是可以通过笔尖重写的。",
+      "proof_zh": "“虽然他后面会变得越来越垃圾，但至少在现阶段他可能还没有彻底堕落。你要想，《全知读者视角》里的刘众赫一上来也是个心理变态。既然他后来能被感化，说明这条线说不定也还有转机。”",
+      "relation": "2:1",
+      "similarity": 0.6514,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch580_054",
+      "chapter": 580,
+      "scene_type": "banter_monologue",
+      "en_context": "\"It's a convenient world.\"",
+      "draft_zh": "“不过，一切从头开始也挺有意思的。而且在这里，只要提升属性，身材和体能就会自己变好。”\n“真是个便利的世界。”",
+      "proof_zh": "“不过从头开始练也挺有意思的。而且在这里只要提升能力值，肌肉和体能就会自动变强。”",
+      "relation": "2:1",
+      "similarity": 0.5897,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch586_039",
+      "chapter": 586,
+      "scene_type": "banter_monologue",
+      "en_context": "\"My daughter once told me. She said it's good that those handsome companions save each other all the time.\"",
+      "draft_zh": "“啊……”\n“女儿以前对我说过。她说那些长得好看的同伴们每次都拼尽全力拯救彼此，这感觉真的很好。”",
+      "proof_zh": "“女儿以前对我说过，她喜欢看那些俊男靓女每次都拼尽全力互相救赎。”",
+      "relation": "2:1",
+      "similarity": 0.4545,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch589_015",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "但刘众赫身上不断增多的血淋淋伤口，却昭示着战斗的惨烈。\n千仁浩就在这里。",
+      "proof_zh": "但刘众赫身上层层叠加的血痕却昭示着「千仁浩就在此处」。",
+      "relation": "2:1",
+      "similarity": 0.4815,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch589_088",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“我以前从来没有问过你。”“问什么？”“你为什么偏偏要活成这幅鬼样子。”」",
+      "proof_zh": "「“我以前从来没有问过你。”」\n「“问什么？”」",
+      "relation": "1:2",
+      "similarity": 0.6316,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch589_090",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“我只是想努力活下去而已。唯独在这一轮里，我比以往活得稍微长久了那么一些。”“说实话，这一轮你确实让我感到挺意外的。我没想到你居然敢主动把矛头指向那些‘十恶’。”“那是因为你太小瞧了这具身体里隐藏的巨大潜能。”“我承认。”“所以说，要是你早点把我收为同伴，不就没这么多破事了嘛。”」",
+      "proof_zh": "「“我只是在努力活下去而已，而这一轮我比以往活得稍微久了那么一点。”」\n「“说实话，这一轮你确实让我大吃一惊。我没想到你居然能打倒所有的‘十恶’。”」",
+      "relation": "1:2",
+      "similarity": 0.4368,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch589_101",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“你脑子没坏掉吧？我可是亲手杀光了你的那些同伴。”“我知道。”“知道这些，你居然还愿意拉拢我成为你的同伴？”“算不上是真正的同伴，但也相差无几了。”“……我看你真的是彻底疯了。”」",
+      "proof_zh": "「“你脑子没坏掉吧？我可是亲手杀光了你的同伴。”」\n「“我知道。”」",
+      "relation": "1:2",
+      "similarity": 0.4719,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch590_131",
+      "chapter": 590,
+      "scene_type": "combat",
+      "en_context": "Lee Jihye gripped the hilt of her sword, and Jung Heewon stepped forward as if to protect me.",
+      "draft_zh": "“这前面已经禁止通行了，识相的就赶紧原路滚回去吧。”\n瞧瞧这态度。",
+      "proof_zh": "“这前面已经禁止通行了，识相的话就赶紧原路回去吧。”",
+      "relation": "2:1",
+      "similarity": 0.766,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "ch564_035",
+      "chapter": 564,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The constellations of the 'absolute good' system are moved by your heroism.]",
+      "draft_zh": "[“绝对善”阵营的星座正为你的英勇之举深受触动。]\n啥？",
+      "proof_zh": "［“绝对善”阵营的星座们正为您的英勇之举深受触动。］",
+      "relation": "2:1",
+      "similarity": 0.8,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 7.9
+    },
+    {
+      "id": "ch581_194",
+      "chapter": 581,
+      "scene_type": "memory_playback",
+      "en_context": "Of course, just inciting myself to be Yoo Joonghyuk didn't really make me Yoo Joonghyuk.",
+      "draft_zh": "「一道惨白的弧光瞬间划破了黑暗。」",
+      "proof_zh": "「一道惨白的弧光划破黑暗。」",
+      "relation": "1:1",
+      "similarity": 0.6957,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 7.8
+    },
+    {
+      "id": "ch590_102",
+      "chapter": 590,
+      "scene_type": "system_panel",
+      "en_context": "\"Ah.......\"",
+      "draft_zh": "[专用技能‘角色特性视窗’已发动。]",
+      "proof_zh": "［已发动专用技能‘登场人物浏览’。］\n〈人物资讯〉",
+      "relation": "1:2",
+      "similarity": 0.3571,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "paragraph_restructured"
+      ],
+      "score": 7.6
+    },
+    {
+      "id": "ch574_066",
+      "chapter": 574,
+      "scene_type": "banter_monologue",
+      "en_context": "Did I have a deadline in my dreams?",
+      "draft_zh": "「那是我责编的名字。」\n「责编？」",
+      "proof_zh": "“那是我责任编辑的名字。”",
+      "relation": "2:1",
+      "similarity": 0.5556,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 7.4
+    },
+    {
+      "id": "ch561_041",
+      "chapter": 561,
+      "scene_type": "banter_monologue",
+      "en_context": "When I first set up this plan, I knew this would be a crisis point.",
+      "draft_zh": "在我起初构思这个求生策略时，我就料到这里会是一个致命的转折点。\n我也早就为这个瞬间准备了对策。",
+      "proof_zh": "在起初构思这个求生策略时，我就料到这里会是一个重要的转折点，自然也早就准备了对策。",
+      "relation": "2:1",
+      "similarity": 0.7342,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch561_160",
+      "chapter": 561,
+      "scene_type": "banter_monologue",
+      "en_context": "That's a line I didn't mean him to say?",
+      "draft_zh": "在金铁阳用近乎狂热的眼神死死盯着我的瞬间，周围的人也纷纷顺着他的视线，将目光聚焦在了我身上。",
+      "proof_zh": "等一下，我可没打算搞得这么神棍啊？\n在金铁阳用近乎狂热的眼神死死盯着我的时候，周围的人也纷纷将目光聚焦在了我身上。",
+      "relation": "1:2",
+      "similarity": 0.6882,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch563_024",
+      "chapter": 563,
+      "scene_type": "banter_monologue",
+      "en_context": "Frowning, Lee Cheoldoo grabbed my throat with both hands. With a crack, my breathing was cut off in an instant.",
+      "draft_zh": "“你笑什么笑？”\n李铁斗皱起眉头，双手死死掐住我的喉咙。只听咯吧一声，我的呼吸瞬间被切断。",
+      "proof_zh": "李铁斗皱起眉头，双手死死掐住我的喉咙。颈椎似乎发出不妙的脆响，呼吸转瞬之间就被切断。",
+      "relation": "2:1",
+      "similarity": 0.5205,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch563_141",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The Bureau has given you limited recognition for your way of killing.]",
+      "draft_zh": "[你利用虚假信息煽动人群，导致他们“自寻死路”。]",
+      "proof_zh": "［您利用虚假信息煽动人群，引导他们“自寻死路”。］",
+      "relation": "1:1",
+      "similarity": 0.7778,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch563_143",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[Some constellations have sponsored you for the new scenario you have shown.]",
+      "draft_zh": "[管理局将你的杀戮方式命名为“煽动杀戮”。]",
+      "proof_zh": "［管理局将您的击杀方式命名为“煽动杀戮”。］",
+      "relation": "1:1",
+      "similarity": 0.6875,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch563_166",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Author's Note",
+      "draft_zh": "[你当前附身的角色是“煽动家 千仁浩”。]",
+      "proof_zh": "［您当前附身的登场人物是“煽动家 千仁浩”。］",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch564_024",
+      "chapter": 564,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The constellation 'Monarch of the Small Fries' is interested in you.]",
+      "draft_zh": "[星座“鼠辈的君主”对你产生了兴趣。]",
+      "proof_zh": "［星座“鼠辈的君主”对您产生兴趣。］",
+      "relation": "1:1",
+      "similarity": 0.72,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch564_025",
+      "chapter": 564,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The constellations of the 'absolute evil' system are interested in you.]",
+      "draft_zh": "[“绝对恶”阵营的星座对你产生了兴趣。]",
+      "proof_zh": "［“绝对恶”阵营的星座们对您产生兴趣。］",
+      "relation": "1:1",
+      "similarity": 0.6429,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch565_202",
+      "chapter": 565,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Monarch of the Small Fries' is looking at you in disbelief.]",
+      "draft_zh": "[星座“鼠辈的君主”难以置信地看着你。]",
+      "proof_zh": "［星座“鼠辈的君主”难以置信地注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.7586,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch567_158",
+      "chapter": 567,
+      "scene_type": "system_panel",
+      "en_context": "\"There was a bug.\"",
+      "draft_zh": "[星座“鼠辈的君主”向你赞助了100金币。]",
+      "proof_zh": "［星座“鼠辈的君主”向您赞助了100 Coin。］",
+      "relation": "1:1",
+      "similarity": 0.7059,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch589_061",
+      "chapter": 589,
+      "scene_type": "banter_monologue",
+      "en_context": "",
+      "draft_zh": "在想通这一点的瞬间，我的脑海中再次浮现出我曾与金独子一同走过的那片无尽雪原。",
+      "proof_zh": "一切似乎都串联起来了。\n脑海中再次浮现出我曾与金独子一同走过的那片无尽雪原。",
+      "relation": "1:2",
+      "similarity": 0.6957,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch589_075",
+      "chapter": 589,
+      "scene_type": "combat",
+      "en_context": "",
+      "draft_zh": "被魔气重重包裹着的黑天魔剑爆发出森冷的剑罡，宛如劈山裂石般劈头盖脸朝刘众赫狂暴斩下。",
+      "proof_zh": "千仁浩还能使用魔王的力量。\n被魔气重重包裹着的黑天魔剑暴涨出以太刀锋，劈山裂石般朝刘众赫强劲斩下。",
+      "relation": "1:2",
+      "similarity": 0.4819,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 7.2
+    },
+    {
+      "id": "ch563_136",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[You succeeded in killing in a unique way that no one has ever attempted before.]",
+      "draft_zh": "[你成功以史无前例的独特方式完成了杀戮。]",
+      "proof_zh": "［您以史无前例的方式完成了击杀。］",
+      "relation": "1:1",
+      "similarity": 0.6,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "concise_rewrite"
+      ],
+      "score": 7.0
+    },
+    {
+      "id": "ch582_098",
+      "chapter": 582,
+      "scene_type": "system_panel",
+      "en_context": "[The demon king 'Devil of Lust and Wrath' is looking at you with strange eyes.]",
+      "draft_zh": "[专用技能‘煽动 Lv.3’正以最大负荷强行运转！]",
+      "proof_zh": "［专用技能‘煽动Lv.3’强烈发动中！］",
+      "relation": "1:1",
+      "similarity": 0.5161,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "concise_rewrite"
+      ],
+      "score": 7.0
+    },
+    {
+      "id": "ch586_182",
+      "chapter": 586,
+      "scene_type": "system_panel",
+      "en_context": "[A constellation wearing a straw mat glares at you.]",
+      "draft_zh": "[星座‘阴险的谋略家’对你的倒霉遭遇发出嗤笑。]",
+      "proof_zh": "［星座‘阴险的谋略家’嘲笑您的坏运气。］",
+      "relation": "1:1",
+      "similarity": 0.4375,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "concise_rewrite"
+      ],
+      "score": 7.0
+    },
+    {
+      "id": "ch590_076",
+      "chapter": 590,
+      "scene_type": "system_panel",
+      "en_context": "Dansoo ahjussi's arms were damp with cold sweat.",
+      "draft_zh": "[星座‘住在砖瓦房的小猪’在为你们加油打气。]",
+      "proof_zh": "［星座‘住砖房的小猪’为您加油打气。］",
+      "relation": "1:1",
+      "similarity": 0.5333,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "concise_rewrite"
+      ],
+      "score": 7.0
+    },
+    {
+      "id": "ch590_078",
+      "chapter": 590,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Pig Living in a Brick House' cheers you on.]",
+      "draft_zh": "[星座‘啃指甲的耗子’默默地俯视着你。]",
+      "proof_zh": "［星座‘啃指甲的老鼠’注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.48,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "concise_rewrite"
+      ],
+      "score": 7.0
+    },
+    {
+      "id": "ch561_099",
+      "chapter": 561,
+      "scene_type": "memory_playback",
+      "en_context": "[Do you want to check the reader's feedback?]",
+      "draft_zh": "「那一刻，金铁阳陡然醒悟自己原来是金南云的堂哥。体内流淌的浓浓血脉亲情瞬间涌上心头……（共143字）」",
+      "proof_zh": "「那一刻，金铁阳陡然醒悟自己原来是金南云的堂哥，一股难以言喻的冲动随着血液一起沸腾……（共143字）」",
+      "relation": "1:1",
+      "similarity": 0.5714,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "voice_polish"
+      ],
+      "score": 6.8
+    },
+    {
+      "id": "ch570_215",
+      "chapter": 570,
+      "scene_type": "banter_monologue",
+      "en_context": "\"Suddenly I feel like I'm back in the Paleolithic age.\"",
+      "draft_zh": "“这感觉，瞬间回到了旧石器时代啊。”",
+      "proof_zh": "“感觉好像突然回到旧石器时代呢。”",
+      "relation": "1:1",
+      "similarity": 0.4615,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "voice_polish"
+      ],
+      "score": 6.8
+    },
+    {
+      "id": "ch571_124",
+      "chapter": 571,
+      "scene_type": "memory_playback",
+      "en_context": "[This story is very plausible.]",
+      "draft_zh": "「哪怕面临双臂韧带全部断裂的风险，千仁浩依然拼尽全力，将队友们狠狠推了开来。」",
+      "proof_zh": "「哪怕面临双臂韧带撕裂的风险，千仁浩依然拼尽全力将队友们推离危险。」",
+      "relation": "1:1",
+      "similarity": 0.7419,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "voice_polish"
+      ],
+      "score": 6.8
+    },
+    {
+      "id": "ch572_194",
+      "chapter": 572,
+      "scene_type": "combat",
+      "en_context": "The fight was quick to end.",
+      "draft_zh": "郑熙媛的双膝处瞬间飙出两道血箭，她整个人失去平衡，痛苦地向前栽倒在地上。",
+      "proof_zh": "郑熙媛的双膝处喷出血液，整个人失去平衡，痛苦地向前栽倒在地。",
+      "relation": "1:1",
+      "similarity": 0.7241,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch579_223",
+      "chapter": 579,
+      "scene_type": "banter_monologue",
+      "en_context": "Blue-white ether surged from the woman's fist. It was meant to gather energy and end it in a single blow.",
+      "draft_zh": "在《全知读者视角》的正文里，我并没有把这段战斗写得太详细，但实际上，暗黑守护者在这里还隐藏着一个极其阴险的最终阶段机制。",
+      "proof_zh": "在《全知读者视角》里，我并没有把这段战斗写得太详细，但实际上黑暗守护者还隐藏着一个最终阶段的机制。",
+      "relation": "1:1",
+      "similarity": 0.7292,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch579_227",
+      "chapter": 579,
+      "scene_type": "banter_monologue",
+      "en_context": "\"Dodge! There's one more! Last one is from the floor!\"",
+      "draft_zh": "几乎在我话音落下的刹那，一根极其粗壮的暗黑触手毫无征兆地从她脚下的石板中猛烈暴起。",
+      "proof_zh": "我话音刚落，一根粗壮的触手猝不及防地从她脚下的石板中暴起。",
+      "relation": "1:1",
+      "similarity": 0.4688,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch582_073",
+      "chapter": 582,
+      "scene_type": "banter_monologue",
+      "en_context": "The black etheric energy from the dark flower revived the dying 'Dark Keeper'.",
+      "draft_zh": "吱吱！鼠人们发出了惊恐的尖叫，四五根粗壮的触手从暗黑守护者庞大的躯壳中暴起，瞬间砸向四周。",
+      "proof_zh": "吱吱！鼠人们发出了惊恐的尖叫，四根粗壮的触手从黑暗守护者身后暴起，砸向四周。",
+      "relation": "1:1",
+      "similarity": 0.6849,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch583_101",
+      "chapter": 583,
+      "scene_type": "banter_monologue",
+      "en_context": "",
+      "draft_zh": "下一刻，杀戮之王瞬间瞪大了双眼，他的整个瞳孔深处，竟宛如被一滴浓稠的墨汁彻底晕染开一般，瞬间化作了漆黑的一片死寂。",
+      "proof_zh": "杀戮之王瞪大了双眼。他的整个瞳孔宛如被滴入浓稠的墨汁一般，转瞬间晕染成了一片漆黑。",
+      "relation": "1:1",
+      "similarity": 0.5455,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch584_131",
+      "chapter": 584,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Dog Who Threw Himself Into the Flames' is sharing the probability of 'Rice Cake-Eating Tiger'.]",
+      "draft_zh": "[星座‘紧箍儿的囚徒’为动物兄弟们这波极其团结的操作鼓掌起哄。]",
+      "proof_zh": "［星座‘紧箍儿的囚徒’为动物兄弟们鼓掌叫好。］",
+      "relation": "1:1",
+      "similarity": 0.6512,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch589_115",
+      "chapter": 589,
+      "scene_type": "banter_monologue",
+      "en_context": "",
+      "draft_zh": "一股无法言喻的彻骨寒意顺着我的脊梁骨瞬间狂涌而上。",
+      "proof_zh": "无法言喻的彻骨寒意游走在我的脊梁之上。",
+      "relation": "1:1",
+      "similarity": 0.55,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch590_099",
+      "chapter": 590,
+      "scene_type": "combat",
+      "en_context": "\"Ugh, there.\"",
+      "draft_zh": "在看清这少女的刹那，景世仁整个人如遭雷击般瞬间僵立在了铁轨上，呆若木鸡。",
+      "proof_zh": "在看清来者的刹那，景世仁整个人如遭雷击般呆若木鸡。",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch590_171",
+      "chapter": 590,
+      "scene_type": "constellation_dialogue",
+      "en_context": "At the same time, Gong Pildu nodded.",
+      "draft_zh": "看样子，孔弼斗此刻多半已经将这片区域强行霸占为他自己的【私有地】了。大片黑漆漆的小型防卫炮塔瞬间从他的【武装地带】结界中密密麻麻地升腾了起来。",
+      "proof_zh": "看样子孔弼斗已经将这片区域圈画为自己的［私有地］了。［武装地带］范围内整齐划一地升起了形似格林机枪的迷你炮塔。",
+      "relation": "1:1",
+      "similarity": 0.3964,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "concise_rewrite"
+      ],
+      "score": 6.6
+    },
+    {
+      "id": "ch576_061",
+      "chapter": 576,
+      "scene_type": "memory_playback",
+      "en_context": "At best, I've incited Bang Cheolsoo to remove the danger from Geumho Station. We can't let that crazy Yoo Joonghyuk destroy our peaceful Geumho Station.",
+      "draft_zh": "这丫头，挺懂事的嘛。\n「景世仁当务之急只有一件事：绝对要阻止刘众赫铲除铁头帮。」",
+      "proof_zh": "「景世仁觉得当务之急只有一件事：绝对要阻止刘众赫铲除铁头帮。」",
+      "relation": "2:1",
+      "similarity": 0.7931,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 6.5
+    },
+    {
+      "id": "ch557_082",
+      "chapter": 557,
+      "scene_type": "banter_monologue",
+      "en_context": "I could feel people looking this way in the distance.",
+      "draft_zh": "这大叔似乎也明白过来了，轻轻发出一声惊叹。",
+      "proof_zh": "“这里。”\n似乎这点提示足矣，大叔轻轻发出一声惊叹。",
+      "relation": "1:2",
+      "similarity": 0.4865,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch558_133",
+      "chapter": 558,
+      "scene_type": "banter_monologue",
+      "en_context": "'Crouching Figure.'",
+      "draft_zh": "在原著中，拥有“大器晚成”属性的可是郑熙媛。",
+      "proof_zh": "“潜伏者”。\n在正传中，拥有“潜伏者”属性的可是郑熙媛。",
+      "relation": "1:2",
+      "similarity": 0.5,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch563_023",
+      "chapter": 563,
+      "scene_type": "banter_monologue",
+      "en_context": "Kim Cheolyang was singing a hymn with them. Oh worms, germs, and whatever, they were celebrating my death.",
+      "draft_zh": "金哲良正和他们一起唱着赞美诗。什么虫子、细菌之类的，他们正为我的死亡而欢庆。",
+      "proof_zh": "金铁阳正和他们一起唱着赞美诗，什么虫子、细菌之类的。他们正为我即将到来的死亡而欢欣鼓舞。\n“你还敢笑？”",
+      "relation": "1:2",
+      "similarity": 0.7368,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch563_061",
+      "chapter": 563,
+      "scene_type": "memory_playback",
+      "en_context": "I then looked at Lee Hyekyung, who was bringing yogurt to her son, Jeong Hancheol, who was meeting his girlfriend, and Ji Hyungdong, who was going to run a chicken restaurant with his wife.",
+      "draft_zh": "接着，我看向了正给儿子拿酸奶的李惠京，正准备去见女友的郑汉哲，还有打算和妻子一起开炸鸡店的池炯东。",
+      "proof_zh": "「神啊。」\n接着，我看向了原本要去给儿子买酸奶的李惠京，打算去女友家吃饭的郑汉哲，还有和妻子一起开炸鸡店的池炯东。",
+      "relation": "1:2",
+      "similarity": 0.6739,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch565_088",
+      "chapter": 565,
+      "scene_type": "banter_monologue",
+      "en_context": "【■■■ ■■.】",
+      "draft_zh": "伴随着一阵“嗤嗤嗤”的火花声，我的身体各处亮起了蓝光，脊椎骨仿佛被烈火炙烤一般，传来一阵撕心裂肺的剧痛，瞬间吞噬了我的意识。",
+      "proof_zh": "伴随一阵“滋滋滋”的异响，我的身体各处跃起苍蓝的火花。脊椎仿佛在被烈火炙烤，传来一阵撕心裂肺的剧痛。\n我的意识瞬间陷入黑暗。",
+      "relation": "1:2",
+      "similarity": 0.5421,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch565_253",
+      "chapter": 565,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Marry?",
+      "draft_zh": "“智允以前经常念叨，说这个星座是整部《全知读者视角》里最棒的，她以后甚至想嫁给这样的人。”",
+      "proof_zh": "“智允以前经常提及他，说是整部《全知读者视角》里最棒的星座，如果有机会她甚至想跟他结婚。”\n结婚？",
+      "relation": "1:2",
+      "similarity": 0.5263,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch566_013",
+      "chapter": 566,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The constellation 'Sneaking Schemer' is using a ploy that does not readily lend the stigma to make the incarnation strong.......]",
+      "draft_zh": "[星座“阴险的谋略家”正在盘算着不轻易赐予圣痕，以此来磨炼化身……]",
+      "proof_zh": "［星座“阴险的谋略家”表示不会轻易赐予星痕，借此以磨炼自己的化身……］\n这份期待终究是错付了。",
+      "relation": "1:2",
+      "similarity": 0.381,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch566_119",
+      "chapter": 566,
+      "scene_type": "banter_monologue",
+      "en_context": "\"Everybody move. Walk carefully.\"",
+      "draft_zh": "月台区域的隔离壁障终于彻底消失，能看见远处的幸存者们正在往这边探头探脑。",
+      "proof_zh": "月台区域的空气墙终于彻底消失，能看见远处的幸存者们正在往这边窥探。\n“大家一起上，记得谨慎一点。”",
+      "relation": "1:2",
+      "similarity": 0.6486,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch566_146",
+      "chapter": 566,
+      "scene_type": "banter_monologue",
+      "en_context": "As I watched the panicked man blink stupidly, I gripped the pipe with both hands. The feel of the hard pipe was vivid against my palms.",
+      "draft_zh": "看着喽啰惊慌失措地眨巴着眼，我双手死死扣住铁管。冰冷坚硬的金属触感清晰地印在掌心。",
+      "proof_zh": "“啊？”\n看着对方惊慌失措的样子，我双手死死拧住钢管。冰冷而坚硬的金属触感清晰地拓印在掌心。",
+      "relation": "1:2",
+      "similarity": 0.5867,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch567_048",
+      "chapter": 567,
+      "scene_type": "banter_monologue",
+      "en_context": "\"It was a fitting end for him. He died fighting.\"",
+      "draft_zh": "“这也算符合他的结局了。他是战斗到最后一刻才死的。”\n“跟谁——”",
+      "proof_zh": "“他曾骄傲地战斗到最后一刻，大概这也是最适合他的结局吧。”",
+      "relation": "2:1",
+      "similarity": 0.4681,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch569_088",
+      "chapter": 569,
+      "scene_type": "banter_monologue",
+      "en_context": "Thinking about it, it wasn't a strange that Jung Heewon misunderstand me in that kind of situation.",
+      "draft_zh": "仔细想想，在那种情况下，也难怪郑熙媛会误会。",
+      "proof_zh": "“哦，那些啊。”\n在那种情况下也不怪郑熙媛会误解。",
+      "relation": "1:2",
+      "similarity": 0.6111,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch572_187",
+      "chapter": 572,
+      "scene_type": "constellation_dialogue",
+      "en_context": "I was speechless for a moment.",
+      "draft_zh": "如果我在这里随口胡编，绝对会被[测谎]当场戳穿。",
+      "proof_zh": "“啊……”\n如果我在这里信口雌黄，绝对会被［测谎］当场拆穿。",
+      "relation": "1:2",
+      "similarity": 0.6154,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch574_067",
+      "chapter": 574,
+      "scene_type": "banter_monologue",
+      "en_context": "\"It's the name of my editor.\"",
+      "draft_zh": "我想，稍微透露点实话也没关系。反正我也搞不清千仁浩原本是干什么的，大概是个骗子之类的吧。",
+      "proof_zh": "“责任编辑？”\n我觉得对她稍微透露点真实信息也没关系。反正我也不知道千仁浩原本是干什么工作的，大概是个职业骗子之类的吧。",
+      "relation": "1:2",
+      "similarity": 0.6154,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch577_131",
+      "chapter": 577,
+      "scene_type": "combat",
+      "en_context": "I continued.",
+      "draft_zh": "「“‘你拯救了无数人的生命，为了保护刘众赫战斗到了最后一刻。最终你被铁血烈龙的吐息击中，化为了漫天飞灰。你知道那个时候，刘众赫是怎么说的吗？’」",
+      "proof_zh": "“拯救了无数生命的你，直到最后都守护着刘众赫，最终被铁血龙的龙息击中，化为一抹灰烬。你知道那时刘众赫时怎么说的吗？”\n“可惜盾牌没了。”",
+      "relation": "1:2",
+      "similarity": 0.431,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch580_172",
+      "chapter": 580,
+      "scene_type": "banter_monologue",
+      "en_context": "\"Even if you know the contents of the Book of Revelation, you are, at your core, an ordinary human being. Few humans can kill their own kind without hesitation because they're suddenly in a novel.\"",
+      "draft_zh": "“即便通读了《启示录》，大家在本质上也依然只是生活在和平年代的普通人。突然掉进小说世界里，没有几个人能毫无心理障碍地对同类痛下杀手。”",
+      "proof_zh": "我闭上了嘴。\n“即便知道《启示录》的内容，大家在本质上也依然是生活在和平年代的普通人。突然掉进小说世界里，没有几个人能毫无犹豫地对同类痛下杀手。”",
+      "relation": "1:2",
+      "similarity": 0.7667,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch581_005",
+      "chapter": 581,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Apparently, [Eye of Sin] had recorded the nineteen people I killed with 'demagogy killing' as a 'sin'.",
+      "draft_zh": "看来，【罪恶之眼】将我之前利用舆论害死的十九个人全部判定为我背负的“罪孽”了。",
+      "proof_zh": "看来［罪恶之眼］将我之前利用煽动杀戮害死的十九个人全部判定为“罪孽”了。\n这也算吗？太不公平了吧。",
+      "relation": "1:2",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch582_077",
+      "chapter": 582,
+      "scene_type": "combat",
+      "en_context": "Pusyusyusyuk!",
+      "draft_zh": "它们根本来不及防备从脚下泥土中毫无征兆突刺而出的无影触手。刹那间，三名鼠人的腹部齐齐被贯穿，痛苦地被悬空挑起，发出凄厉的惨叫。",
+      "proof_zh": "它们根本来不及防备从脚下毫无征兆突刺而出的另一批触手。眨眼之间，三名鼠人的腹部被齐齐贯穿，无助地发出凄厉的惨叫。\n“凯利督！”",
+      "relation": "1:2",
+      "similarity": 0.6306,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch583_148",
+      "chapter": 583,
+      "scene_type": "banter_monologue",
+      "en_context": "",
+      "draft_zh": "“其实很简单。那个箱子，即使我们拿到了，也是个用不了的废铁。”",
+      "proof_zh": "我放弃随机道具宝箱的理由其实很简单。\n“即使我们拿到了那个箱子也是用不了的。”",
+      "relation": "1:2",
+      "similarity": 0.5965,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch583_172",
+      "chapter": 583,
+      "scene_type": "banter_monologue",
+      "en_context": "",
+      "draft_zh": "“看来这个第41轮，确实跟金独子经历的那第三轮有着天壤之别啊。”",
+      "proof_zh": "“看来第41轮确实跟金独子经历的第3轮有不少区别啊。”\n“天壤之别。”",
+      "relation": "1:2",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch584_141",
+      "chapter": 584,
+      "scene_type": "banter_monologue",
+      "en_context": "A place dozens of steps away from the core of the 'Edge of Darkness'.",
+      "draft_zh": "在充斥着浓稠黑色以太的‘黑暗之根’边缘，一个身穿白风衣的女人正静静地立在黑暗中。",
+      "proof_zh": "一个身穿白风衣的女人正伫立于‘黑暗之根’的浓稠黑色以太之中。\n“哦……？”",
+      "relation": "1:2",
+      "similarity": 0.5806,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch585_019",
+      "chapter": 585,
+      "scene_type": "banter_monologue",
+      "en_context": "Upon closer inspection, the slime had eyes. Narrow eyes.",
+      "draft_zh": "仔细一看，这史莱姆居然长着眼睛。两只眯眯眼。",
+      "proof_zh": "仔细一看，这史莱姆居然长着一双眯眯眼。\n“给窝——”",
+      "relation": "1:2",
+      "similarity": 0.7222,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch586_038",
+      "chapter": 586,
+      "scene_type": "banter_monologue",
+      "en_context": "\"Probably that there are a lot of handsome characters.\"",
+      "draft_zh": "“大概是因为里面有很多长得很帅的角色吧。”",
+      "proof_zh": "“大概是因为里面有很多帅哥吧。”\n“哦……”",
+      "relation": "1:2",
+      "similarity": 0.6,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch587_014",
+      "chapter": 587,
+      "scene_type": "constellation_dialogue",
+      "en_context": "At the constellation's sudden message, Jung Heewon stared at the air and tilted her head.",
+      "draft_zh": "看着半空中突然弹出来的星座系统提示，郑熙媛疑惑地歪了歪头：",
+      "proof_zh": "看着突然弹出来的星座讯息，郑熙媛疑惑地歪了歪头。\n“秃头……？”",
+      "relation": "1:2",
+      "similarity": 0.6939,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch587_016",
+      "chapter": 587,
+      "scene_type": "constellation_dialogue",
+      "en_context": "I briefly explained it.",
+      "draft_zh": "“我大概明白星座是什么意思了。就像是神仙一样的存在，对吧？”",
+      "proof_zh": "“我大概明白了，星座是类似神仙的一种存在，对吧？”\n“差不多。”",
+      "relation": "1:2",
+      "similarity": 0.4348,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch588_145",
+      "chapter": 588,
+      "scene_type": "banter_monologue",
+      "en_context": "Black wings stretched out from the coat.",
+      "draft_zh": "有那么一瞬间，我的心脏甚至漏跳了一拍。\n因为我第一反应甚至怀疑，那难不成是金独子本尊。",
+      "proof_zh": "有那么一瞬，我以为他就是金独子，不禁屏住呼吸。",
+      "relation": "2:1",
+      "similarity": 0.25,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch589_034",
+      "chapter": 589,
+      "scene_type": "combat",
+      "en_context": "",
+      "draft_zh": "那股足以斩碎夜幕的凌厉剑罡[注 1]，瞬间将破天剑的刀刃牢牢包裹其中。\n耀眼的光芒撕碎了沉重的黑暗，破天剑结结实实地劈中了某个实体。",
+      "proof_zh": "足以斩裂黑夜的凌厉剑罡[注 1]凝聚在振天霸刀的刃口。以太刀锋的耀眼光芒连周遭的黑暗都一分为二。与此同时，振天霸刀传来了劈中某个实体的手感。",
+      "relation": "2:1",
+      "similarity": 0.2689,
+      "rewrite_signals": [
+        "ai_cliche_trimmed",
+        "paragraph_restructured"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch589_050",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「《灭活法》里，真的毫无遗漏地记录了刘众赫所有的回归轮次吗？」",
+      "proof_zh": "「《灭活法》真的巨细无遗地记录了刘众赫的所有回归吗？」\n我第一次意识到了这个问题。",
+      "relation": "1:2",
+      "similarity": 0.4211,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch589_070",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "随着这一声低沉的断喝，千仁浩破烂的身躯从废墟瓦砾堆中缓缓挣扎着站了起来。",
+      "proof_zh": "随着一声低喝，千仁浩从废墟瓦砾中缓缓爬了起来。\n「“这下你的队友可算是彻底死光了，刘众赫。”」",
+      "relation": "1:2",
+      "similarity": 0.4,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch589_097",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "经过了一阵短暂得令人心碎的沉默，刘众赫才缓缓再次开口。",
+      "proof_zh": "「“仅凭这些你还不配做我的宿敌。”」\n刘众赫沉默了一会儿，才缓缓再次开口。",
+      "relation": "1:2",
+      "similarity": 0.3846,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch589_102",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "千仁浩微弱的语气里，此刻交织着对刘众赫无情的痛恨，以及对这个即将崩塌的世界的深深哀恸。",
+      "proof_zh": "「“……我看你是彻底疯了。”」\n千仁浩的语气里交杂着对刘众赫的滔天恨意以及对这个世界的沉痛哀恸。",
+      "relation": "1:2",
+      "similarity": 0.4156,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch590_056",
+      "chapter": 590,
+      "scene_type": "banter_monologue",
+      "en_context": "\"How did...... Do you really have a 'Fourth Wall' or something?\"",
+      "draft_zh": "一睁眼看清我的脸，丹数大叔顿时老泪纵横，哭得像个受了委屈的小孩：",
+      "proof_zh": "刚看清我的脸，丹数大叔顿时老泪纵横。\n“千万要没事啊……”",
+      "relation": "1:2",
+      "similarity": 0.5714,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch590_126",
+      "chapter": 590,
+      "scene_type": "system_panel",
+      "en_context": "Dangerous?",
+      "draft_zh": "我顾不上仔细查看结算通知，直接把视线转回同伴们的身上。",
+      "proof_zh": "我顾不上查看结算奖励，赶忙把视线转回同伴们的方向。\n“我先去交涉。”",
+      "relation": "1:2",
+      "similarity": 0.549,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 6.4
+    },
+    {
+      "id": "ch566_120",
+      "chapter": 566,
+      "scene_type": "system_panel",
+      "en_context": "Dansoo ahjussi got tense next to me. He's a reliable ahjussi, not running away even at times like this.",
+      "draft_zh": "“大家都动起来，脚步放轻点。”\n逼近的暴徒围裙上沾满了喷溅的血迹。不用想也知道，这些家伙在第一任务里是通过残杀无辜者才活下来的。",
+      "proof_zh": "逼近的暴徒身上沾满了喷溅的血迹。都不用细想，这些家伙肯定是在第一个任务里通过杀害他人才活下来的。",
+      "relation": "2:1",
+      "similarity": 0.5051,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch571_154",
+      "chapter": 571,
+      "scene_type": "system_panel",
+      "en_context": "I watched the whole thing, covered in the beast's blood.",
+      "draft_zh": "大毒犀被生生斩断的前爪重重砸落在我的身旁，喷溅出大片极不真实、触目惊心的鲜血。\n我被怪兽温热的鲜血溅了满头满脸，怔怔地注视着眼前发生的一幕。",
+      "proof_zh": "尸毒犀牛被一击斩下的断肢砸落在身旁，我被从怪兽伤口喷射出来的温热鲜血溅了满头满脸，怔怔地注视着眼前发生的一幕。",
+      "relation": "2:1",
+      "similarity": 0.4737,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch575_111",
+      "chapter": 575,
+      "scene_type": "constellation_dialogue",
+      "en_context": "No matter how strong Jung Heewon is, she can't defeat a sea commander with just [Kendo] and [Demon Slaying].",
+      "draft_zh": "哪怕郑熙媛实力再强，单凭[剑道]和[屠魔]也绝无可能击败海洋司令官级鱼龙。\n但我写下了它可以，那它就一定可以。",
+      "proof_zh": "按常理来说，哪怕郑熙媛实力再强，单凭［剑道］和［鬼杀］这两个技能也不可能击败海怪。",
+      "relation": "2:1",
+      "similarity": 0.4359,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch581_107",
+      "chapter": 581,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Then.",
+      "draft_zh": "[由于当前查看的目标数量较多，信息将自动精简为‘角色简报’。]\n[角色简报]",
+      "proof_zh": "［由于当前查看的对象数量较多，信息将自动精简为‘摘要浏览’。］",
+      "relation": "2:1",
+      "similarity": 0.6538,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch584_108",
+      "chapter": 584,
+      "scene_type": "constellation_dialogue",
+      "en_context": "This was another unexpected suggestion.",
+      "draft_zh": "十二地支舞会。\n听起来大概就是十二地支星座版的‘星座宴会’或者‘美食协会’吧。",
+      "proof_zh": "听起来大概是十二生肖版本的‘星座盛宴’或者‘美食协会’吧。",
+      "relation": "2:1",
+      "similarity": 0.5185,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch587_166",
+      "chapter": 587,
+      "scene_type": "constellation_dialogue",
+      "en_context": "I don't have the 'Samyeongdang's Beads', nor do I have 'Samyeongdang's Bamboo Stick'.",
+      "draft_zh": "我既没有佩戴‘泗溟大师的念珠’，也没有‘泗溟大师的竹杖’在手。\n我也既没有金独子拥有的【第四面墙】，也没有像他那般自带破魔属性的专属被动技能。",
+      "proof_zh": "我既没有携带‘泗溟大师的念珠’或者‘泗溟大师的竹杖’，也没有金独子的［第四面墙］或者像他一样事先学习［破魔］技能。",
+      "relation": "2:1",
+      "similarity": 0.5143,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch588_022",
+      "chapter": 588,
+      "scene_type": "constellation_dialogue",
+      "en_context": "When one person finished, another began to speak.",
+      "draft_zh": "啪啪啪啪。\n一个人讲完，下一个人接着起身倾诉。",
+      "proof_zh": "一个人讲完，下一个人接着起身讲述故事。",
+      "relation": "2:1",
+      "similarity": 0.7059,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch590_036",
+      "chapter": 590,
+      "scene_type": "system_panel",
+      "en_context": "These were the people who proved their 'value' in the infamous first scenario.",
+      "draft_zh": "他们是在那场惨烈血腥的第一任务中，凭借自己的表现证明了生存‘价值’的人。\n他们之前在面对一地死尸时没有退缩，在直面那些狰狞恐怖的蝼蛄时也能咬着牙拼死一搏。",
+      "proof_zh": "他们已经在臭名昭著的第一个任务里证明了自己的‘价值’。之前在面对一地死尸时没有退缩，对战狰狞可怖的蝼蛄时也能咬着牙拼死一搏。",
+      "relation": "2:1",
+      "similarity": 0.576,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch590_146",
+      "chapter": 590,
+      "scene_type": "constellation_dialogue",
+      "en_context": "At the same time I shouted Jung Heewon's name instinctively, Lee Jihye's figure disappeared.",
+      "draft_zh": "嘎嘣！\n郑熙媛那灌注了【剑道】劲力、布满裂纹的蝼蛄小刀，精准物竞挡下了李智慧迎头斩下的【剑法训练】斩击。",
+      "proof_zh": "郑熙媛灌注了［剑道］劲力的蝼蛄骨刃，精准地格挡下了李智慧被［剑法锻炼］加成的斩击。",
+      "relation": "2:1",
+      "similarity": 0.4737,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 6.2
+    },
+    {
+      "id": "ch564_036",
+      "chapter": 564,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Huh?",
+      "draft_zh": "[“绝对善”阵营的星座对你想拯救所有人的善意留下了深刻印象。]",
+      "proof_zh": "哈？\n［“绝对善”阵营的星座们对您想拯救所有人的善意留下了深刻印象。］",
+      "relation": "1:2",
+      "similarity": 0.8462,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "paragraph_restructured"
+      ],
+      "score": 6.1
+    },
+    {
+      "id": "ch563_157",
+      "chapter": 563,
+      "scene_type": "memory_playback",
+      "en_context": "Because he was the only one of the many characters in the whole Omniscient Reader that I didn't like.",
+      "draft_zh": "「“除了像这家伙一样的家伙……其他的我全员推。”」",
+      "proof_zh": "「除了这家伙……其他的我全员推。」",
+      "relation": "1:1",
+      "similarity": 0.7143,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch565_157",
+      "chapter": 565,
+      "scene_type": "combat",
+      "en_context": "Considering its late-game potential, it wasn't a bad choice instead of a narrative class one.",
+      "draft_zh": "被誉为“拓神”的半岛顶尖武斗派星座。",
+      "proof_zh": "被誉为“神剑拓”的顶尖武斗派。",
+      "relation": "1:1",
+      "similarity": 0.48,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch566_055",
+      "chapter": 566,
+      "scene_type": "memory_playback",
+      "en_context": "I didn't hear the communication go off, which meant that Bihyung was still listening to me.",
+      "draft_zh": "「分成比例定在三七开，我七你三。这可是直播行业的默认结算标准。」",
+      "proof_zh": "「分成比例七三开，我七你三。这可是业界的默认标准。」",
+      "relation": "1:1",
+      "similarity": 0.5652,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch566_069",
+      "chapter": 566,
+      "scene_type": "memory_playback",
+      "en_context": "Ji Eunyoo used to say similar things when she was complaining about management.",
+      "draft_zh": "「我只是很熟悉你们圈子的规则罢了。」",
+      "proof_zh": "「我只是很熟悉业界规则罢了。」",
+      "relation": "1:1",
+      "similarity": 0.64,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch572_007",
+      "chapter": 572,
+      "scene_type": "memory_playback",
+      "en_context": "「The original Cheon Inho didn't meet Yoo Joonghyuk now.」",
+      "draft_zh": "「在原作中，原本的千仁浩在这个时候根本不可能遇到刘众赫。」",
+      "proof_zh": "「正传的千仁浩不该在这时遇到刘众赫。」",
+      "relation": "1:1",
+      "similarity": 0.4103,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch572_141",
+      "chapter": 572,
+      "scene_type": "memory_playback",
+      "en_context": "I remembered Ji Eunyoo's advice one last time.",
+      "draft_zh": "「现在，刘众赫真正渴望的到底是什么？」",
+      "proof_zh": "「现在，刘众赫到底想要做什么？」",
+      "relation": "1:1",
+      "similarity": 0.48,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch572_168",
+      "chapter": 572,
+      "scene_type": "memory_playback",
+      "en_context": "As I looked at the blood dripping from Yoo Joonghyuk's spear pole, I had an eerie feeling.",
+      "draft_zh": "我极想问问他，你之前遇到的那些所谓的‘先知’，如今都怎么样了？",
+      "proof_zh": "「刘众赫把之前遇到的那些‘先知’都怎样处理了呢？」",
+      "relation": "1:1",
+      "similarity": 0.3636,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch572_183",
+      "chapter": 572,
+      "scene_type": "constellation_dialogue",
+      "en_context": "However, Yoo Joonghyuk's expression was strange.",
+      "draft_zh": "“[测谎]并不是绝对完美的判定，在上一轮，你就曾在没有使用[喜怒不形于色]的情况下成功骗过了我。”",
+      "proof_zh": "“［测谎］的判定并不完美，上一轮你就曾在没有使用［扑克脸］的情况下成功骗过了我。”",
+      "relation": "1:1",
+      "similarity": 0.6761,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch575_063",
+      "chapter": 575,
+      "scene_type": "memory_playback",
+      "en_context": "He said.",
+      "draft_zh": "「在这个地方，任何事情都可能化为现实。」",
+      "proof_zh": "「在这里任何虚构都可以化为现实。」",
+      "relation": "1:1",
+      "similarity": 0.4286,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch581_073",
+      "chapter": 581,
+      "scene_type": "memory_playback",
+      "en_context": "「At that moment, Cheon Inho threw the spike in his right hand forward.」",
+      "draft_zh": "「就在那个瞬间，千仁浩反手将右手中的尖刺向前猛地掷了出去。」",
+      "proof_zh": "「就在那个瞬间，千仁浩将右手的尖刺猛地掷了出去。」",
+      "relation": "1:1",
+      "similarity": 0.7556,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch581_190",
+      "chapter": 581,
+      "scene_type": "memory_playback",
+      "en_context": "I'm terrified. I'll die if I do something wrong.",
+      "draft_zh": "「我是刘众赫。我是天下无敌的刘众赫，我是最帅的刘众赫，谁也打不过我……」",
+      "proof_zh": "「我是刘众赫，我是天下无敌的刘众赫，我是英俊潇洒的刘众赫。」",
+      "relation": "1:1",
+      "similarity": 0.7308,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch581_213",
+      "chapter": 581,
+      "scene_type": "memory_playback",
+      "en_context": "I reflexively looked up into the air.",
+      "draft_zh": "「难道说，所有被拉进《全知读者视角》世界的读者们，真的都只附身在了‘化身’的身上吗？」",
+      "proof_zh": "「被拉进《全知读者视角》世界的读者们只会附身在‘化身’之上吗？」",
+      "relation": "1:1",
+      "similarity": 0.6316,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch588_113",
+      "chapter": 588,
+      "scene_type": "constellation_dialogue",
+      "en_context": "['Lie Detection' has confirmed that the statement is true.]",
+      "draft_zh": "“你是不是忘了，我拥有可以完美骗过【测谎】判定的被动天赋？”",
+      "proof_zh": "“你是不是忘了我可以完美骗过［测谎］的判定？”",
+      "relation": "1:1",
+      "similarity": 0.7,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch588_148",
+      "chapter": 588,
+      "scene_type": "memory_playback",
+      "en_context": "「\"That's a funny expression, Yoo Joonghyuk. I've already failed this turn, I should start over. Is that the face you make when you think about that?\"」",
+      "draft_zh": "「“只要按下重置的按钮，一切都可以再次推倒从头来过，这确实是一门方便无比的买卖啊。”」",
+      "proof_zh": "「“只要按下重置按钮，一切都可以从头来过，还真是便利的能力啊。”」",
+      "relation": "1:1",
+      "similarity": 0.4667,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_010",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「这情形，就仿佛只剩下了刘众赫独自一人。」",
+      "proof_zh": "「仿佛这个世界只剩刘众赫一人。」",
+      "relation": "1:1",
+      "similarity": 0.3571,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_059",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「有些世界线，根本就没有被记载在《灭活法》的小说里。」",
+      "proof_zh": "「有些世界线没有被记录在《灭活法》里。」",
+      "relation": "1:1",
+      "similarity": 0.5882,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_064",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「那么，在申流承成为‘洪水之灾’之前，那漫长折磨的属于申流承本尊的故事，又是被记录在哪儿的呢？」",
+      "proof_zh": "「那么在申流承成为‘泛滥之灾’之前的回归又可曾被记录过？」",
+      "relation": "1:1",
+      "similarity": 0.3871,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_066",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「那是，在申流承被献祭送走之前，她与刘众赫在第41轮携手共同战斗的那些空白历史。」",
+      "proof_zh": "「申流承与刘众赫在第41轮携手战斗的故事。」",
+      "relation": "1:1",
+      "similarity": 0.5283,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_110",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“你凭什么会想当然地觉得，重启的次数是无限的呢？”」",
+      "proof_zh": "「“你为什么觉得重启次数是无限的呢？”」",
+      "relation": "1:1",
+      "similarity": 0.5882,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_114",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“这，已经是我最后一次按下重启回归的按钮了。”」",
+      "proof_zh": "「“这将是我最后一次回归。”」",
+      "relation": "1:1",
+      "similarity": 0.4444,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch589_116",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“如果在接下来的这一轮里再次失败，这个宇宙中的一切，都将彻底化作永恒的毁灭与虚无。”」",
+      "proof_zh": "「“如果下一轮再次失败，这个宇宙的一切都将迎来永恒的毁灭。”」",
+      "relation": "1:1",
+      "similarity": 0.5667,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch590_022",
+      "chapter": 590,
+      "scene_type": "combat",
+      "en_context": "\"What did you do?\"",
+      "draft_zh": "“刚才那些怪物有点古怪。它们并没有主动攻击我，只是用一种很诡异的眼神直勾勾地盯着我……”",
+      "proof_zh": "“刚才那些怪物有点古怪。它们都没有主动攻击，就只是站在远处瞪着我……”",
+      "relation": "1:1",
+      "similarity": 0.5538,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch590_081",
+      "chapter": 590,
+      "scene_type": "memory_playback",
+      "en_context": "[The constellation 'Nail-Eating Rat' watches you.]",
+      "draft_zh": "「“这世上，绝对不存在如此纯粹卑劣的恶棍。”」",
+      "proof_zh": "「“这世上绝不存在如此卑劣的恶棍。”」",
+      "relation": "1:1",
+      "similarity": 0.7586,
+      "rewrite_signals": [
+        "concise_rewrite",
+        "voice_polish"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "ch564_028",
+      "chapter": 564,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The constellations of the 'absolute evil' system are backing you.]",
+      "draft_zh": "[“绝对恶”阵营的星座正支持着你。]",
+      "proof_zh": "［“绝对恶”阵营的星座们正支持着您。］",
+      "relation": "1:1",
+      "similarity": 0.8,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 5.7
+    },
+    {
+      "id": "ch567_018",
+      "chapter": 567,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Sneaking Schemer' looks at you as if they're offended.]",
+      "draft_zh": "[星座“阴险的谋略家”像被冒犯了一般看着你。]",
+      "proof_zh": "［星座“阴险的谋略家”像被冒犯了一般注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.8,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 5.7
+    },
+    {
+      "id": "ch567_051",
+      "chapter": 567,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Monarch of the Small Fries' is watching your story with interest.]",
+      "draft_zh": "[星座“鼠辈的君主”正津津有味地注视着你的故事。]",
+      "proof_zh": "［星座“鼠辈的君主”津津有味地注视着您的故事。］",
+      "relation": "1:1",
+      "similarity": 0.8108,
+      "rewrite_signals": [
+        "system_honorific_fix",
+        "voice_polish"
+      ],
+      "score": 5.7
+    },
+    {
+      "id": "ch574_153",
+      "chapter": 574,
+      "scene_type": "memory_playback",
+      "en_context": "\"Yes.\"",
+      "draft_zh": "这对我来说犹如当头一棒。在这个世界里，果然存在着我没有写过的‘故事’。",
+      "proof_zh": "「这个世界果然存在着没被写进小说里的‘故事’。」\n这个事实给了我当头棒喝。",
+      "relation": "1:2",
+      "similarity": 0.3448,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch583_136",
+      "chapter": 583,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「那么，这些设定，到底是我在现实世界里凭空创造出来的……还是当年的韩秀英通过某种方式传递给我的呢？」",
+      "proof_zh": "这个世界实现了无数被我在草稿阶段废弃，正传里完全没有登场过的‘设定’。\n「那么是我原创了这些设定，还是韩秀英写好后由刘众赫传递给我的呢？」",
+      "relation": "1:2",
+      "similarity": 0.297,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch583_197",
+      "chapter": 583,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“开局就直接送两百个福利礼包什么的，这后面的战斗哪里还有半点紧张感啊。”“那你说怎么办？”“我觉得，还是改成正文最后那样，只留下一个比较合理。”“行吧，听你的，改了改了。”」",
+      "proof_zh": "「“开局屠龙宝刀点击就送的话，后面的战斗哪里还有悬念啊。”」\n「“那你说该怎么办？”」",
+      "relation": "1:2",
+      "similarity": 0.2857,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch584_103",
+      "chapter": 584,
+      "scene_type": "memory_playback",
+      "en_context": "\"I appreciate the offer, but.......\"",
+      "draft_zh": "果然不出我所料。\n这种好事背后的代价，往往是一个让人哭笑不得的无理要求。",
+      "proof_zh": "「这种好事的背后往往隐藏着一个难以接受的代价。」",
+      "relation": "2:1",
+      "similarity": 0.3137,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch585_211",
+      "chapter": 585,
+      "scene_type": "combat",
+      "en_context": "[The constellation 'Lily Blooming in Aquarius' looks at incarnation 'Kyung Sein'.]",
+      "draft_zh": "“不对，拿剑的姿势应该是这样。”",
+      "proof_zh": "“不对，应该这样持剑。”\n“现在呢？”",
+      "relation": "1:2",
+      "similarity": 0.2857,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch589_019",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "终于，极度缓慢地，刘众赫紧抿的嘴唇微微动了动。",
+      "proof_zh": "刘众赫的嘴唇轻启。\n「“快睁眼。”」",
+      "relation": "1:2",
+      "similarity": 0.2759,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch589_096",
+      "chapter": 589,
+      "scene_type": "memory_playback",
+      "en_context": "",
+      "draft_zh": "「“你该不会是在暗示，在你的下一次人生中，你打算邀请我成为你的同伴吧？这具装载着‘十恶’之一、甚至被你视为毕生宿敌的‘恶意辩者’的臭皮囊？”“……”“为什么保持沉默，刘众赫？”“就凭你刚才的那点三脚猫功夫，还远远配不上做我的宿敌。”」",
+      "proof_zh": "「“你该不会打算在下次回归中邀请我成为你的同伴吧？这位‘十恶’之一，人称‘邪恶诡辩家’，作为你毕生宿敌而存在的千仁浩？”」\n「“……”」",
+      "relation": "1:2",
+      "similarity": 0.2878,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 5.6
+    },
+    {
+      "id": "ch557_184",
+      "chapter": 557,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The possessed's exclusive skill has been activated.]",
+      "draft_zh": "[被附身者的专属属性已激活。]",
+      "proof_zh": "［被附身者的专用特性已发动。］",
+      "relation": "1:1",
+      "similarity": 0.5455,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch557_185",
+      "chapter": 557,
+      "scene_type": "system_panel",
+      "en_context": "With the system message, my mind suddenly calmed down. The things I needed to say and the things I could do were sorted out.",
+      "draft_zh": "[被附身者的专属技能已激活。]",
+      "proof_zh": "［被附身者的专用技能已发动。］",
+      "relation": "1:1",
+      "similarity": 0.6364,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch563_099",
+      "chapter": 563,
+      "scene_type": "system_panel",
+      "en_context": "That's why my head will explode after everyone else's.",
+      "draft_zh": "[<星星直播>的意志正在注视着你。]",
+      "proof_zh": "［〈星星直播〉的意志注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.7273,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch563_133",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[You have slaughtered a total of 19 creatures.]",
+      "draft_zh": "[你共屠杀了19个生命。]",
+      "proof_zh": "［您总共击杀了19个生命体。］",
+      "relation": "1:1",
+      "similarity": 0.6,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch563_137",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[A few constellations marvel at your killing strategy.]",
+      "draft_zh": "[少数星座对你的杀戮策略叹为观止。]",
+      "proof_zh": "［少数星座对您兵不血刃的击杀手段叹为观止。］",
+      "relation": "1:1",
+      "similarity": 0.4375,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch563_140",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[You incited people with false information, only for them to 'kill themselves'.]",
+      "draft_zh": "[<星星直播>认可了你独特的杀戮方式。]",
+      "proof_zh": "［〈星星直播〉认可了您独特的击杀方式。］",
+      "relation": "1:1",
+      "similarity": 0.6429,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch563_142",
+      "chapter": 563,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[The Bureau has named your way of killing as 'demagogy killing'.]",
+      "draft_zh": "[管理局对你的杀戮方式给予有限程度的认可。]",
+      "proof_zh": "［管理局对您的击杀方式给予有限程度的认可。］",
+      "relation": "1:1",
+      "similarity": 0.7222,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch564_029",
+      "chapter": 564,
+      "scene_type": "system_panel",
+      "en_context": "[Constellations have sponsored you 300 coins.]",
+      "draft_zh": "[星座向你赞助了300金币。]",
+      "proof_zh": "［星座向您赞助了300 Coin。］",
+      "relation": "1:1",
+      "similarity": 0.5833,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch567_145",
+      "chapter": 567,
+      "scene_type": "constellation_dialogue",
+      "en_context": "But today, he used his imagination to think about the future.",
+      "draft_zh": "[角色‘方哲洙’对你产生了些许信任。]",
+      "proof_zh": "［登场人物‘方铁洙’对您产生了些许信任。］",
+      "relation": "1:1",
+      "similarity": 0.5,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch570_111",
+      "chapter": 570,
+      "scene_type": "system_panel",
+      "en_context": "\"Ahjussi! Run! Come on!\"",
+      "draft_zh": "[专属技能‘煽动 Lv.2’强力激活！]",
+      "proof_zh": "［专用技能‘煽动Lv.2’强力发动！］",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch571_080",
+      "chapter": 571,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[You want to do something unexpected.]",
+      "draft_zh": "[你想要做出意料之外的行为。]",
+      "proof_zh": "［您想要做出偏离剧情的行动。］",
+      "relation": "1:1",
+      "similarity": 0.3636,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch571_105",
+      "chapter": 571,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Now I had a glimpse of what was about to happen.",
+      "draft_zh": "[你可以在描写中引入额外概然性。]",
+      "proof_zh": "［您可以在描述中引入额外概然性。］",
+      "relation": "1:1",
+      "similarity": 0.7692,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch572_041",
+      "chapter": 572,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[Your creativity is currently depleted and you can't enter the 'Snowfield'.]",
+      "draft_zh": "[你当前联想力不足，无法进入‘雪原’。]",
+      "proof_zh": "［您的创作力已耗尽，无法进入‘雪原’。］",
+      "relation": "1:1",
+      "similarity": 0.3846,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch572_042",
+      "chapter": 572,
+      "scene_type": "system_panel",
+      "en_context": "[You can take a penalty and enter the 'Snowfield' once more.]",
+      "draft_zh": "[你可以通过承受惩罚，再次进入一次‘雪原’。]",
+      "proof_zh": "［您可以通过接受惩罚，再次进入‘雪原’，仅限一次。］",
+      "relation": "1:1",
+      "similarity": 0.6471,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch572_136",
+      "chapter": 572,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[You story is impossible anyway.]",
+      "draft_zh": "[‘雪原’开始质疑你的才华。]",
+      "proof_zh": "［‘雪原’开始质疑您的才华。］",
+      "relation": "1:1",
+      "similarity": 0.7778,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch572_146",
+      "chapter": 572,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[Leaving the 'Snowfield'.]",
+      "draft_zh": "[你的联想力已彻底枯竭。你今日无法再次进入‘雪原’。]",
+      "proof_zh": "［您的创作力已彻底枯竭。今日无法再次进入‘雪原’。］",
+      "relation": "1:1",
+      "similarity": 0.7179,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch572_175",
+      "chapter": 572,
+      "scene_type": "system_panel",
+      "en_context": "Perhaps, this was my last chance.",
+      "draft_zh": "[专属技能‘煽动 Lv.3’全力激活！]",
+      "proof_zh": "［专用技能‘煽动Lv.3’全力发动！］",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch579_003",
+      "chapter": 579,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[Passing goblins will be scared away by your strength.]",
+      "draft_zh": "[路过的鬼怪都会被你的力量吓跑。]",
+      "proof_zh": "［路过的低等怪物都会被您的力量吓跑。］",
+      "relation": "1:1",
+      "similarity": 0.5714,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch581_038",
+      "chapter": 581,
+      "scene_type": "system_panel",
+      "en_context": "[Your exclusive skill '■■' is blossoming!]",
+      "draft_zh": "[您的专属技能‘■■’正在绽放！]",
+      "proof_zh": "［您的专用技能‘■■’正在进化！］",
+      "relation": "1:1",
+      "similarity": 0.5556,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch581_191",
+      "chapter": 581,
+      "scene_type": "system_panel",
+      "en_context": "「I am Yoo Joonghyuk. Yoo Joonghyuk, super strong Yoo Joonghyuk, handsome Yoo",
+      "draft_zh": "[专属技能‘煽动 Lv.3’已开启！]",
+      "proof_zh": "［专用技能‘煽动Lv.3’已发动！］",
+      "relation": "1:1",
+      "similarity": 0.6364,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch581_215",
+      "chapter": 581,
+      "scene_type": "system_panel",
+      "en_context": "From across the pitch-black darkness, I felt a gaze upon me.",
+      "draft_zh": "[星座‘传播黑死病的下水道老鼠’冷冷地俯视着你。]",
+      "proof_zh": "［星座‘传播黑死病的下水道老鼠’注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.7429,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch582_097",
+      "chapter": 582,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Plague-Carrying Rat' has left the channel.]",
+      "draft_zh": "[魔王‘色欲与愤怒的魔王’正用一种异样的眼神注视着你。]",
+      "proof_zh": "［魔王‘盛怒与欲望的魔神’正用异样的眼神注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.4762,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch586_013",
+      "chapter": 586,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Demon-like Judge of Fire' is looking at you.]",
+      "draft_zh": "[星座‘恶魔般的烈火审判者’正在打量着你。]",
+      "proof_zh": "［星座‘恶魔般的火之审判者’注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.4667,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch586_058",
+      "chapter": 586,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Demon-like Judge of Fire' has sponsored you 100 coins.]",
+      "draft_zh": "[星座‘恶魔般的烈火审判者’向你赞助了100 Coin。]",
+      "proof_zh": "［星座‘恶魔般的火之审判者’向您赞助了100 Coin。］",
+      "relation": "1:1",
+      "similarity": 0.7727,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch586_181",
+      "chapter": 586,
+      "scene_type": "constellation_dialogue",
+      "en_context": "But the statue we found was already broken.",
+      "draft_zh": "[一位戴着草帽的星座怒视着你。]",
+      "proof_zh": "［一位身披袈裟的星座怒视着您。］",
+      "relation": "1:1",
+      "similarity": 0.5,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch586_192",
+      "chapter": 586,
+      "scene_type": "constellation_dialogue",
+      "en_context": "I slowly lifted the upper half of the statue from the ground.",
+      "draft_zh": "[一位戴着草帽的星座对你的行为感到困惑不解。]",
+      "proof_zh": "［一位身披袈裟的星座对您的行为感到困惑。］",
+      "relation": "1:1",
+      "similarity": 0.5556,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch586_214",
+      "chapter": 586,
+      "scene_type": "system_panel",
+      "en_context": "I smirked, looked at the two of them, and gave a short salute to the statue.",
+      "draft_zh": "[星座‘脱发义兵长’被你的诚意深深打动！]",
+      "proof_zh": "［星座‘秃头义兵长’被您的诚意深深打动！］",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch586_216",
+      "chapter": 586,
+      "scene_type": "system_panel",
+      "en_context": "For the sake of future transmigrated readers, I'll kindly point it out.",
+      "draft_zh": "[星座‘脱发义兵长’向你给予了赞助。]",
+      "proof_zh": "［星座‘秃头义兵长’给予了您赞助。］",
+      "relation": "1:1",
+      "similarity": 0.48,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch588_058",
+      "chapter": 588,
+      "scene_type": "system_panel",
+      "en_context": "I swung my thorn with all my might. My opponent was a spirit, so the hit damage was low, but the Specter's face was slightly distorted.",
+      "draft_zh": "[8级幽灵种‘恶灵’正死死盯着你。]",
+      "proof_zh": "［8级幽灵种‘心魔’注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.3636,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch590_075",
+      "chapter": 590,
+      "scene_type": "system_panel",
+      "en_context": "\"No.\"",
+      "draft_zh": "[星座‘爱吃年糕的猛虎’充满担忧地俯瞰着你们一行人。]",
+      "proof_zh": "［星座‘爱吃年糕的老虎’担忧地注视着您与您的同伴。］",
+      "relation": "1:1",
+      "similarity": 0.3902,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 5.4
+    },
+    {
+      "id": "ch570_074",
+      "chapter": 570,
+      "scene_type": "combat",
+      "en_context": "I thought she was dead, but to my surprise, Kyung Sein staggered to her feet.",
+      "draft_zh": "伴随着一声沉闷的撞击声，她整个人横飞出去，狠狠砸在轨道的墙壁上。",
+      "proof_zh": "伴随着一声沉闷的肉体撞击声，她小小的身体横飞出去，重重砸在隧道的墙壁上。",
+      "relation": "1:1",
+      "similarity": 0.6,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 5.0
+    },
+    {
+      "id": "ch570_125",
+      "chapter": 570,
+      "scene_type": "combat",
+      "en_context": "[Kendo(劍道)]",
+      "draft_zh": "钢管宛如流水般划过的痕迹，瞬间削去了第二只正摇摇欲坠的地鼠的半个脑袋。",
+      "proof_zh": "钢管以迅雷不及掩耳之势击出，瞬间削去了第二只蝼蛄的半个脑袋。",
+      "relation": "1:1",
+      "similarity": 0.4068,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 5.0
+    },
+    {
+      "id": "ch584_121",
+      "chapter": 584,
+      "scene_type": "system_panel",
+      "en_context": "[The constellation 'Rice Cake-Eating Tiger' says that's really it.]",
+      "draft_zh": "[星座‘爱吃年糕的猛虎’显得极其亢奋。]",
+      "proof_zh": "［星座‘爱吃年糕的老虎’表示自己非常满意。］",
+      "relation": "1:1",
+      "similarity": 0.4,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 5.0
+    },
+    {
+      "id": "ch588_043",
+      "chapter": 588,
+      "scene_type": "constellation_dialogue",
+      "en_context": "Maybe not here, but somewhere out there in the universe, a part of me had lived that life.",
+      "draft_zh": "这个故事被我编织得如此栩栩如生、细节拉满，甚至有那么一瞬间，我恍惚觉得这难道是曾经真实发生过的惨剧。",
+      "proof_zh": "这个故事被我描绘得如此栩栩如生，甚至有那么一瞬，我恍惚觉得这像是真在我身上发生过的惨剧。",
+      "relation": "1:1",
+      "similarity": 0.6353,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 5.0
+    },
+    {
+      "id": "ch588_138",
+      "chapter": 588,
+      "scene_type": "combat",
+      "en_context": "A man stood in the center of the bloodbath.",
+      "draft_zh": "浓烈刺鼻的焦黑浓烟熏得我眼睛酸涩生疼，紧接着涌上来的一股令人作呕的黏稠血腥味，几乎让我的脑门剧烈刺痛起来。",
+      "proof_zh": "刺鼻的焦黑浓烟熏得我眼睛阵阵酸涩，不知何处还传来浓厚得令人作呕的血腥味，多重刺激之下只觉得头疼欲裂。",
+      "relation": "1:1",
+      "similarity": 0.3789,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 5.0
+    },
+    {
+      "id": "ch586_088",
+      "chapter": 586,
+      "scene_type": "combat",
+      "en_context": "\"It's the Magic Power Stove we used earlier. You take care of it and use it to cook.\"",
+      "draft_zh": "“就是刚才用过的魔力火炉。你收好了，带着大家用它烤肉。”",
+      "proof_zh": "“这是……？”\n“之前用过的魔力火炉。你收好了，带着大家用它烤肉。”",
+      "relation": "1:2",
+      "similarity": 0.8182,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "voice_polish"
+      ],
+      "score": 4.9
+    },
+    {
+      "id": "ch563_102",
+      "chapter": 563,
+      "scene_type": "system_panel",
+      "en_context": "I tried to ease the rising terror of death.",
+      "draft_zh": "[少数星座正注视着你。]",
+      "proof_zh": "［少数星座注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 4.8
+    },
+    {
+      "id": "ch571_066",
+      "chapter": 571,
+      "scene_type": "constellation_dialogue",
+      "en_context": "[Your can't intervene in the character's actions.]",
+      "draft_zh": "[你无法干预该角色的行为。]",
+      "proof_zh": "［您无法干涉该角色的行为。］",
+      "relation": "1:1",
+      "similarity": 0.7,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 4.8
+    },
+    {
+      "id": "ch570_218",
+      "chapter": 570,
+      "scene_type": "combat",
+      "en_context": "\"You need to grind it a bit more for it to be useful. There are rocks around so skillfully grind the blade.\"",
+      "draft_zh": "「我可以接话吗？」\n我深吸了一口气，然后半开玩笑地以一种极其配合的浮夸语调说出了下一句台词：",
+      "proof_zh": "我深吸了一口气，然后半开玩笑地以一种极其配合的浮夸语调说出了下一句台词。",
+      "relation": "2:1",
+      "similarity": 0.9167,
+      "rewrite_signals": [
+        "paragraph_restructured",
+        "concise_rewrite"
+      ],
+      "score": 4.7
+    },
+    {
+      "id": "ch563_068",
+      "chapter": 563,
+      "scene_type": "combat",
+      "en_context": "But I couldn't.",
+      "draft_zh": "盯着金哲良原本脑袋所在的空旷虚无，我努力在脑海中勾勒他的五官，却发现那张脸已经模糊不清。\n但我做不到。",
+      "proof_zh": "原本该是他脑袋的位置现在只剩一滩血沫。我努力在脑海中勾勒他的五官样貌，但不知为何总是被什么遮挡般模糊不清。",
+      "relation": "2:1",
+      "similarity": 0.3617,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch563_144",
+      "chapter": 563,
+      "scene_type": "system_panel",
+      "en_context": "[4,000 coins have been earned.]",
+      "draft_zh": "[部分星座为你展示的新颖任务赞助了金币。]",
+      "proof_zh": "［部分星座对您通关任务的新颖手法感到满意。］",
+      "relation": "1:1",
+      "similarity": 0.3429,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch565_002",
+      "chapter": 565,
+      "scene_type": "system_panel",
+      "en_context": "—Please select your sponsor.",
+      "draft_zh": "—请选择你的赞助者。\n—你选择的赞助者将成为你强大的后盾。",
+      "proof_zh": "—请选择您的背后星。您所选择的背后星将成为您可靠的赞助者。",
+      "relation": "2:1",
+      "similarity": 0.375,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch565_063",
+      "chapter": 565,
+      "scene_type": "system_panel",
+      "en_context": "He is the sponsor behind the regressor Yoo Joonghyuk, who only covets the next story.",
+      "draft_zh": "[未显露修饰语的星座正注视着你。]",
+      "proof_zh": "［一位尚未公开名号的星座注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.2963,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch565_086",
+      "chapter": 565,
+      "scene_type": "system_panel",
+      "en_context": "My breathing stopped, and a chill spread through my body.",
+      "draft_zh": "[未显露修饰语的星座正注视着你。]",
+      "proof_zh": "［尚未公开名号的星座注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.32,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch565_168",
+      "chapter": 565,
+      "scene_type": "combat",
+      "en_context": "Jophiel, Goryeo's First Sword.",
+      "draft_zh": "不，这根本不合常理啊。\n约菲尔、高丽第一剑。",
+      "proof_zh": "指挥官赤红波斯菊约菲尔、高丽第一剑拓俊京。",
+      "relation": "2:1",
+      "similarity": 0.4118,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch567_019",
+      "chapter": 567,
+      "scene_type": "system_panel",
+      "en_context": "[A constellation who hasn't revealed their modifier is looking at you with strange eyes.]",
+      "draft_zh": "[未显露修饰语的星座正以奇妙的眼神注视着你。]",
+      "proof_zh": "［一位尚未公开名号的星座以微妙的表情注视着您。］",
+      "relation": "1:1",
+      "similarity": 0.2564,
+      "rewrite_signals": [
+        "system_honorific_fix"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch570_064",
+      "chapter": 570,
+      "scene_type": "combat",
+      "en_context": "I spun around and landed on my butt.",
+      "draft_zh": "糟糕。\n我整个人失去平衡，在地上摔了个屁股墩儿。",
+      "proof_zh": "对这一击过于自信的我因空挥而失去平衡，踉跄几步之后还摔了个屁股墩儿。",
+      "relation": "2:1",
+      "similarity": 0.36,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch570_104",
+      "chapter": 570,
+      "scene_type": "combat",
+      "en_context": "Dansoo ahjussi, who has relatively low physique and strength, lagged behind. I slowed down a bit to keep pace with him.",
+      "draft_zh": "就在这时，我耳边传来一声刺耳的尖叫。我转头一看，一只地鼠已经咬住了我的衣角。\n衣服已经被渗出的鲜血染红了大片。",
+      "proof_zh": "身侧突然传来一声异响。转头一看，一只蝼蛄已经咬住了我的衣服，快速渗出的血液将破碎布料染得鲜红。",
+      "relation": "2:1",
+      "similarity": 0.4,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch571_156",
+      "chapter": 571,
+      "scene_type": "combat",
+      "en_context": "The image of the poisonous rinhoceros horns, ears and legs being cut off one after another.",
+      "draft_zh": "伴随着大毒犀的利角、耳朵、四肢被如同切豆腐般接连无情斩断的画面。\n这只令人闻风丧胆的第7级凶兽发出凄厉的惨叫，轰然倒地。",
+      "proof_zh": "尸毒犀牛的利角、耳朵、四肢被如同切豆腐般接连无情斩断，这只令人闻风丧胆的庞然大物发出凄厉的惨叫，几息之间颓然倾倒。",
+      "relation": "2:1",
+      "similarity": 0.6538,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch572_023",
+      "chapter": 572,
+      "scene_type": "system_panel",
+      "en_context": "Exclusive Skills: [Sage's Eye Lv.9], [Hand to Hand Combat Lv.10], [Weapons Training Lv.10], [Mental Barrier Lv.6], [Crowd Control Lv.7], [Reasoning Lv.7], [Lie Detection Lv.7].......",
+      "draft_zh": "专属技能：[贤者之眼 Lv.9]、[近身格斗 Lv.10]、[武器修炼 Lv.10]、[精神壁垒 Lv.6]、[群体控制 Lv.7]、[推理 Lv.7]、[测谎 Lv.7]……",
+      "proof_zh": "专用技能：［贤者之眼Lv.9］、［白刃战Lv.10］、［武器锻炼Lv.10］、［精神壁垒Lv.6］、［群体控制Lv.7］、［推理 Lv.7］、［测谎Lv.7］……\n专用技能目录简直永无止境。",
+      "relation": "1:2",
+      "similarity": 0.7387,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch573_104",
+      "chapter": 573,
+      "scene_type": "system_panel",
+      "en_context": "death.",
+      "draft_zh": "1. 化身千仁浩（以下简称甲方）将与\n鬼怪鼻荆（以下简称乙方）签订专属契约，直至所有任务通关或直至其",
+      "proof_zh": "1. 化身千仁浩（以下简称甲方）在完成所有任务或本人死亡前，必须与鬼怪鼻荆（以下简称乙方）缔结专属契约。",
+      "relation": "2:1",
+      "similarity": 0.6429,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch574_094",
+      "chapter": 574,
+      "scene_type": "combat",
+      "en_context": "The 'Stone Hog's Pointed Thorn' is an item that grows by sucking the fluids of sea species.",
+      "draft_zh": "但从理论上讲，同一个口子里塞的刺越多，效果反而越强。\n因为尖刺的数量越多，它们同时生长的速度就越快，鱼龙倒下的时间也就会大大提前。",
+      "proof_zh": "金独子当初在每个喷出口只插了一根尖刺。但从理论上讲，同一个喷出口里塞的尖刺越多，它们同时生长的速度就越快，鱼龙倒下的时间也就会大大提前。",
+      "relation": "2:1",
+      "similarity": 0.6555,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch577_015",
+      "chapter": 577,
+      "scene_type": "combat",
+      "en_context": "With a bright phone flash, my vision gradually returned.",
+      "draft_zh": "伴随着刺眼的手机手电筒强光，我的视力渐渐恢复。\n坚硬的站台地面。四周挤满了人，正关切地俯身端详着我。",
+      "proof_zh": "伴随着刺眼的手机强光，我的视力渐渐恢复清晰。后背似乎贴着坚硬的站台地面。四周挤满了人，正关切地对我嘘寒问暖。",
+      "relation": "2:1",
+      "similarity": 0.7033,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch578_032",
+      "chapter": 578,
+      "scene_type": "system_panel",
+      "en_context": "After all, you'll need his help to clear the final chapter.",
+      "draft_zh": "更何况，如果想要通关最终章，我们必须得到他的助力。\n特别是在这里是《灭活法》而非《全知读者视角》的情况下。",
+      "proof_zh": "特别是在《灭活法》而非《全知读者视角》的世界里，如果想要通关最终任务，我们必须得到他的助力。",
+      "relation": "2:1",
+      "similarity": 0.7407,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch579_043",
+      "chapter": 579,
+      "scene_type": "combat",
+      "en_context": "Its head exploded like a ripe tomato.",
+      "draft_zh": "我反手拔出之前买来的尖刺，随手一戳，刺中了离我最近的一只地鼠。\n那地鼠的脑袋瞬间像熟透的西红柿一样爆裂开来。",
+      "proof_zh": "我反手拔出之前买来的尖刺，刺向离我最近的一只蝼蛄。蝼蛄的脑袋瞬间像熟透的西红柿一样爆裂开来。",
+      "relation": "2:1",
+      "similarity": 0.7556,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch581_203",
+      "chapter": 581,
+      "scene_type": "combat",
+      "en_context": "I reflexively jumped out of the way and swung my sword. I heard the sound of something bouncing off a Ratman's blade. But I didn't manage to deflect them all.",
+      "draft_zh": "我余光一瞥，只见文学少女64的小腿上，已经结结实实地插上了一枚漆黑的毒镖。",
+      "proof_zh": "我余光一瞥，只见文学少女64的大腿上正插着一枚毒镖。\n可恶，还是中招了。",
+      "relation": "1:2",
+      "similarity": 0.5079,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch589_080",
+      "chapter": 589,
+      "scene_type": "combat",
+      "en_context": "",
+      "draft_zh": "浑身浴血的刘众赫发出一声怒吼，一剑斩飞了千仁浩的左臂。紧接着，千仁浩冰冷的刀锋也死死洞穿了刘众赫的侧腹。\n终于，四周所有的余光都彻底燃尽熄灭。两人的体内魔力与力气都已经被彻底压榨一空。",
+      "proof_zh": "浑身浴血的刘众赫发出怒吼，一剑斩飞了千仁浩的左臂。紧接着，千仁浩的刀锋也刺穿了刘众赫的侧腹。两人酣战不止，直到体内的魔力被压榨一空，剑刃不再闪烁，连传说碎片的火光都彻底熄灭。",
+      "relation": "2:1",
+      "similarity": 0.5839,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch589_081",
+      "chapter": 589,
+      "scene_type": "combat",
+      "en_context": "",
+      "draft_zh": "鲜血干涸，刀刃彻底折断。最终。\n传来了一声极其沉重、尘埃落定般的重物倒地声。",
+      "proof_zh": "鲜血滴落的声音，刀刃折断的声音，最终传来了一声沉重、宛如尘埃落定的声音。某个人倒下了。",
+      "relation": "2:1",
+      "similarity": 0.3824,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch590_188",
+      "chapter": 590,
+      "scene_type": "combat",
+      "en_context": "[Do you want to check the reader's feedback?]",
+      "draft_zh": "rlaehrwk99：可第41轮的刘众赫，真的就完完全全是个十恶不赦的恶棍吗？",
+      "proof_zh": "我赶忙点击确认。\nrlaehrwk99：可第41轮的刘众赫真的有这么丧尽天良吗？",
+      "relation": "1:2",
+      "similarity": 0.5714,
+      "rewrite_signals": [
+        "paragraph_restructured"
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "ch565_249",
+      "chapter": 565,
+      "scene_type": "combat",
+      "en_context": "\"I'm not such a patriot that I would call Cheok Jungyeong the strongest either.\"",
+      "draft_zh": "“大叔，我虽然也是韩国人，对‘高丽第一剑’也挺有感情的，但……”",
+      "proof_zh": "“大叔，我也是韩国人，当然对‘高丽第一剑’有情怀加成，但……”",
+      "relation": "1:1",
+      "similarity": 0.5116,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch566_047",
+      "chapter": 566,
+      "scene_type": "combat",
+      "en_context": "But not anymore.",
+      "draft_zh": "那时，身为独一无二的读者的金独子，他的每一步破天荒的操作，在鼻荆眼里都充满了无穷的价值。",
+      "proof_zh": "而身为“唯一读者”的金独子，他每一步破天荒的操作，在鼻荆眼中都充满了难以估量的价值和可能性。",
+      "relation": "1:1",
+      "similarity": 0.6076,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch567_201",
+      "chapter": 567,
+      "scene_type": "combat",
+      "en_context": "I ran toward her with excitement.",
+      "draft_zh": "她是在救赎的魔王金独子最锋锐的第一剑，也是“金独子集团”无可取代的守护者。",
+      "proof_zh": "她曾是“救赎的魔王”金独子手下最锋利的剑刃，也是“金独子集团”无可取代的守护者之一。",
+      "relation": "1:1",
+      "similarity": 0.6567,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch572_167",
+      "chapter": 572,
+      "scene_type": "combat",
+      "en_context": "\"Inho-ssi! Who is this person?\"",
+      "draft_zh": "看着正顺着刘众赫枪杆缓缓滴落的鲜血，我心中升起一股极其不祥的恶寒。",
+      "proof_zh": "看着刘众赫枪杆上缓缓流淌的鲜血，我的脑内冒出了一个令我自己都无比胆寒的疑问。",
+      "relation": "1:1",
+      "similarity": 0.3077,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch574_090",
+      "chapter": 574,
+      "scene_type": "combat",
+      "en_context": "\"There's only one left.\"",
+      "draft_zh": "「把剩下的刺全部塞进这最后一个口子里。」",
+      "proof_zh": "“把剩下的刺全部塞进最后一个喷出口吧。”",
+      "relation": "1:1",
+      "similarity": 0.6875,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch579_212",
+      "chapter": 579,
+      "scene_type": "combat",
+      "en_context": "\"We can help. We're not here to be enemies.\"",
+      "draft_zh": "“别逞强了！你们心里很清楚，光凭她一个人根本撑不了多久！”",
+      "proof_zh": "“别逞强了。你心里很清楚，光凭她一个人根本没法击败守护者。”",
+      "relation": "1:1",
+      "similarity": 0.6809,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch579_220",
+      "chapter": 579,
+      "scene_type": "combat",
+      "en_context": "This was clearly how Kim Dokja had beaten the 'Dark Keeper' in 'Omniscient Reader'.",
+      "draft_zh": "\"砍断它所有的触手。然后给它致命一击。\"",
+      "proof_zh": "“砍断它所有的触手，最后来上致命一击。”",
+      "relation": "1:1",
+      "similarity": 0.6667,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch582_063",
+      "chapter": 582,
+      "scene_type": "combat",
+      "en_context": "I flung the dark flower at them with all my might. It spun in the air, sailed past them, and tumbled into the darkness behind them.",
+      "draft_zh": "火光熄灭的瞬间，一缕浓重的黑烟冲天而起。",
+      "proof_zh": "苍白的火焰落地熄灭，紧接着一柱黑烟冲天而起。",
+      "relation": "1:1",
+      "similarity": 0.3333,
+      "rewrite_signals": [
+        "ai_cliche_trimmed"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch585_047",
+      "chapter": 585,
+      "scene_type": "combat",
+      "en_context": "Well...... at least I didn't give him an empty box, so I guess it's okay.",
+      "draft_zh": "此时此刻，那家伙多半正抱着那个已经用光次数的箱子，满脸杀气吧。想到此时可能正咬牙切齿地念叨着“千仁浩”名字的杀戮之王，我不禁打了个寒颤。",
+      "proof_zh": "此时此刻，他多半正抱着那个已经用光次数的箱子，满脸杀意吧。想到这家伙现在可能正咬牙切齿地念叨着“千仁浩”，我不禁打了个寒颤。",
+      "relation": "1:1",
+      "similarity": 0.7719,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch585_151",
+      "chapter": 585,
+      "scene_type": "combat",
+      "en_context": "\"Take it in turns!\"",
+      "draft_zh": "等大家都拿到了肉，我从怀里掏出了在“黑暗边缘”里得到的‘魔力火炉’。",
+      "proof_zh": "等大家都拿到了肉，我从怀里掏出了在“黑幕”里获得的‘魔力火炉’。",
+      "relation": "1:1",
+      "similarity": 0.7692,
+      "rewrite_signals": [
+        "voice_polish"
+      ],
+      "score": 4.2
+    },
+    {
+      "id": "ch565_083",
+      "chapter": 565,
+      "scene_type": "combat",
+      "en_context": "\"You...... Who are you?\"",
+      "draft_zh": "一股冰凉的寒意顺着我的脊梁骨直冲脑门。",
+      "proof_zh": "刺骨的寒意顺着我的脊梁向上游走。",
+      "relation": "1:1",
+      "similarity": 0.5161,
+      "rewrite_signals": [
+        "concise_rewrite"
+      ],
+      "score": 4.0
+    },
+    {
+      "id": "ch575_118",
+      "chapter": 575,
+      "scene_type": "combat",
+      "en_context": "The enormous impact jolted the view.",
+      "draft_zh": "郑熙媛身形不停，一把抽出我腰间的尖刺。海洋司令官的巨尾横扫水面，擦着她的腰际呼啸而过。",
+      "proof_zh": "郑熙媛趁机抽出我腰间的尖刺。海怪的巨尾横扫水面，擦着她的腰际呼啸而过。",
+      "relation": "1:1",
+      "similarity": 0.7536,
+      "rewrite_signals": [
+        "concise_rewrite"
+      ],
+      "score": 4.0
+    },
+    {
+      "id": "ch581_165",
+      "chapter": 581,
+      "scene_type": "combat",
+      "en_context": "\"The enemy is a low-ranked outer species. Around an 8th to 9th grade pattern, but...... you should be able to deal with them by yourself.\"",
+      "draft_zh": "我算是看懂了这对兄妹的战斗模式了。敢情当哥哥的负责当战术大脑，而当妹妹的则负责上去充当打手输出。",
+      "proof_zh": "我终于看懂这对兄妹的战斗风格了。哥哥负责战术指挥，而妹妹负责上战场打输出。",
+      "relation": "1:1",
+      "similarity": 0.3636,
+      "rewrite_signals": [
+        "concise_rewrite"
+      ],
+      "score": 4.0
+    }
+  ]
+}
